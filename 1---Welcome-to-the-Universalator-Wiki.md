@@ -1,5 +1,7 @@
 The **Universalator** is a script which can be used to launch modded Minecraft server files on PCs.  
 
+The goal of the Universalator project is to be an all-in-one script solution for launching server files on home PCs!
+
     Current versions support use with Windows 10 and newer.  
     The script is written in Batch (BAT) and is contained in a single file.
 
