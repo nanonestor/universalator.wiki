@@ -10,9 +10,9 @@ This is how to get it!
 * Find the location you have downloaded the ZIP file.  Unzip the contents and inside is the Universalator BAT file!  There is no installation of this file - it is a standalone script file which can be copied and pasted into any server files folder you would like to use.
 
 ## System requirements
-* Currently Windows versions 10 and newer is required.
+* Currently Windows versions **10 and newer is required**.
 
-* The **ZIP program 7-zip** is used and required to be installed.  
+* The **ZIP program 7-zip** is used and **required** to be installed.  
 It MUST be installed to the default location of C:\Program Files\7-Zip\  
 You may either:  
 --Install the Windows 64-bit version of 7-zip yourself by getting and using an installer from <https://www.7-zip.org/>.   
