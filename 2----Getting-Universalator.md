@@ -12,7 +12,7 @@ This is how to get it!
 ## System requirements
 * Currently Windows versions 10 and newer is required.
 
-* The ZIP program **7-zip** is used and required to be installed.  
+* The **ZIP program 7-zip** is used and required to be installed.  
 It MUST be installed to the default location of C:\Program Files\7-Zip\  
 You may either:  
 --Install the Windows 64-bit version of 7-zip yourself by getting and using an installer from <https://www.7-zip.org/>.   
