@@ -16,4 +16,4 @@ The **Universalator** is a script which can be used to launch modded Minecraft s
 * Detects potential issues with operating system setup or server folder location and recommends solutions.
 ***
 
-## **For instructions of use and other items, please navigate to various Wiki pages on the right hand menu!**
+ **For instructions of use and other items, please navigate to various Wiki pages on the right hand menu!**
