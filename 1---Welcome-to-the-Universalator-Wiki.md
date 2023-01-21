@@ -1,6 +1,6 @@
 The **Universalator** is a script which can be used to launch modded Minecraft server files on PCs.  
 
-A straightforward user interface allows customizing the desired modloader (Forge, Fabric, etc.) and Minecraft version to be used.
+A straightforward user interface allows customizing the desired modloader (Forge, Fabric, etc.) and Minecraft version to be used, as well as a few other parameters.
 
 The goal of the Universalator project is to be an all-in-one script solution for launching server files on home PCs!
 
