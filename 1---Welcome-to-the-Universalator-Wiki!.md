@@ -4,7 +4,7 @@ The **Universalator** is a script which can be used to launch modded Minecraft s
     The script is written in Batch (BAT) and is contained in a single file.
 
 ***
-## Functions the Universalator can perform:
+ **Functions the Universalator can perform:**
 * **Launches** server files.  Can be used to run any server pack!
 
 * Downloads and **installs server files** for virtually all Forge and Fabric versions.
