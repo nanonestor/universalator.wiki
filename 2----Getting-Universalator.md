@@ -17,7 +17,3 @@ It MUST be installed to the default location of C:\Program Files\7-Zip\
 You may either:  
 --Install the Windows 64-bit version of 7-zip yourself by getting and using an installer from <https://www.7-zip.org/>.   
 --Allow the Universalator script to download and launch for you a copy of the Windows MSI installer for 7-zip.  
-
-## Using the script file
-
-This is how to use it!
