@@ -1,11 +1,15 @@
 
 ***
 
+***
+
 # Quick Summary
 
 Place the `Universalator.bat` file in the same folder as server files and run.  Answer prompts to enter version settings
 
 After the first launch a file named `settings-universalator.txt` will be created which is where settings are stored and may be changed.
+
+***
 
 ***
 
