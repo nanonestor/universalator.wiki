@@ -29,7 +29,7 @@ After the first launch a file named `settings-universalator.txt` will be created
 
 * It is HIGHLY recommended to show file extensions in your file browser.  For example - instead of only seeing a file named `myfile` or `universalator` see the file with it's actual extension - `myfile.txt` or `universalator.bat`.
 
-[Link to article showing how to enable viewing file extensions - (Windows Central)](https://www.windowscentral.com/how-get-most-out-file-explorer-windows-10#show_extensions_fileexplorer_windows10:~:text=and%20network%20shares.-,How%20to%20show%20file%20extensions%20in%20File%20Explorer,-To%20show%20extensions)
+> [Link to article showing how to enable viewing file extensions - (Windows Central)](https://www.windowscentral.com/how-get-most-out-file-explorer-windows-10#show_extensions_fileexplorer_windows10:~:text=and%20network%20shares.-,How%20to%20show%20file%20extensions%20in%20File%20Explorer,-To%20show%20extensions)
 
 ## Starting from scratch - making your own server folder
 
