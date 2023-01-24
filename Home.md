@@ -14,11 +14,11 @@ The goal of the Universalator project is to be an all-in-one script solution for
 
 * **Launches** server files.  Can be used to run any server pack!
 
-* Downloads and **installs server files** for virtually all Forge and Fabric versions.
+    * Downloads and **installs server files** for virtually all Forge and Fabric versions.
 
-* Downloads and unpacks **Java** files from Adoptium Eclipse Temurin - a free and open source publisher of Java. (It uses these Java files to launch the server - it does not alter any existing Java setup on your computer!)
+    * Downloads and unpacks **Java** files from Adoptium Eclipse Temurin - a free and open source publisher of Java. (It uses these Java files to launch the server - it does not alter any existing Java setup on your computer!)
 
-* Scans (optionally) **mod files** for mods which are **required client side only** - can sequester found files which _may_ prevent server from launching successfully.
+    * (optionally) **Scans mod files** for mods which are **required client side only** - can sequester found files which _may_ prevent server from launching successfully.
 
 * Detects potential issues with operating system setup or server folder location and recommends solutions.
 ***
