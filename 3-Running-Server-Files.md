@@ -1,7 +1,7 @@
 
 ***
 
-## TLDR Summary
+# Quick Summary
 
 Place the `Universalator.bat` file in the same folder as server files and run.  Answer prompts to enter version settings
 
