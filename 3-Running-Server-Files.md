@@ -36,8 +36,8 @@ After the first launch a file named `settings-universalator.txt` will be created
 ***
 
 1. Create a new folder which will be the main folder all of the server files will be placed in.  
--- For example - `C:\myserver` or `C:\myservers\mycoolserver`  
--- **DO NOT** create/place this folder on your **desktop**, or in sub-folders of the windows '**documents**' or '**onedrive**' folders.  This is because those folder locations all can have issues with system permissions and also with being used as cloud storage.
+    * For example - `C:\myserver` or `C:\myservers\mycoolserver`  
+    * **DO NOT** create/place this folder on your **desktop**, or in sub-folders of the windows '**documents**' or '**onedrive**' folders.  This is because those folder locations all can have issues with system permissions and also with being used as cloud storage.
 
 ***
 
