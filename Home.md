@@ -27,7 +27,7 @@ Button downloads latest version inside a ZIP file.
 
     * Downloads and **installs server files** for virtually all Forge and Fabric versions.
 
-    * Downloads and unpacks **Java** files from [https://adoptium.net/](Adoptium) - a free and open source publisher of Java. (It uses these Java files to launch the server - it does not alter any existing Java setup on your computer!)
+    * Downloads and unpacks **Java** files from [Adoptium](https://adoptium.net/) - a free and open source publisher of Java. (It uses these Java files to launch the server - it does not alter any existing Java setup on your computer!)
 
 
 * Detects problems with operating system setup, server folder setup, and several other potential issues.
