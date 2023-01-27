@@ -15,7 +15,8 @@ The goal of the Universalator project is to be an all-in-one script solution for
 
 [![Download Latest Version](https://github.com/nanonestor/universalator/blob/images/download-button3.png?raw=true)](https://github.com/nanonestor/universalator/archive/refs/heads/latest.zip)
 
-Button downloads latest version inside a ZIP file.
+Button downloads latest version inside a ZIP file.  
+[(Go to Latest version code on Github)](https://github.com/nanonestor/universalator/tree/latest)
 
 ***
 
