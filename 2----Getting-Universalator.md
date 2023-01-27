@@ -1,10 +1,19 @@
+
+***
+
+[![Download Latest Version](https://github.com/nanonestor/universalator/blob/images/download-button3.png?raw=true)](https://github.com/nanonestor/universalator/archive/refs/heads/latest.zip)
+
+***
+
 ## System requirements
 
 * **Windows versions 10 and newer is required** (currently).
 
 ## Setup
 
-> Basically there is no setup required - the only thing _actually_ required (below) will if not detected - trigger a message in the script to manually or allow automatic installation for!
+> Basically there is no setup required!  
+>  
+> The only thing _actually_ required (described below) will - if not detected - trigger the script to ask to automatically download and launch the installer for 7-zip. (Or you may go download install it yourself manually.)
 
 ***
 
