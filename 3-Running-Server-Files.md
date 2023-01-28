@@ -5,11 +5,25 @@
 
 # Quick Summary
 
-Place the `Universalator.bat` file in the same folder as server files and run.  Answer prompts to enter version settings.
-
-After the first launch a file named `settings-universalator.txt` will be created which is where settings are stored and may be changed.
+* Place the `Universalator.bat` file in the same folder as server files and run.  Answer prompts to enter version settings.
 
 ***
+
+![basic server files](https://github.com/nanonestor/universalator/raw/images/basicserver1.JPG)  
+**Minimum required files** (above) - a folder with mods and a copy of the _Universalator_ BAT script file.
+
+    When not including any 'configs' files (as below) all mods will generate their default configs files on first launch.
+
+![fancy server files](https://github.com/nanonestor/universalator/raw/images/fancyserver1.JPG)  
+**Fancy setup** (above) with additional folders / files for more customizations.
+
+***
+
+* After the first launch a file named `settings-universalator.txt` will be created which is where settings are stored and may be changed.
+
+![server after first launch](https://github.com/nanonestor/universalator/raw/images/fullserver3.JPG)
+
+Example server files after first launch (above).  Note settings file `settings-universalator.txt` now exists!
 
 ***
 
