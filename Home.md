@@ -20,6 +20,8 @@ Button downloads latest version inside a ZIP file.
 
 [![Download Latest Version](https://github.com/nanonestor/universalator/blob/images/download-button3.png?raw=true)](https://github.com/nanonestor/universalator/raw/latest/Universalator17.bat?raw=true)
 
+<a id="raw-url" href="https://github.com/nanonestor/universalator/raw/latest/Universalator17.bat">Download FILE</a>
+
 ***
 
 ## Functions the Universalator can perform:
