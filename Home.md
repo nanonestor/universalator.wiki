@@ -31,7 +31,7 @@ Button downloads latest version inside a ZIP file.
     * Downloads and unpacks **Java** files from [Adoptium](https://adoptium.net/) - a free and open source publisher of Java. (It uses these Java files to launch the server - it does not alter any existing Java setup on your computer!)
 
 
-* Detects problems with operating system setup, server folder setup, and several other potential issues.
+* **Detects problems** with operating system setup, server folder setup, and several other potential issues.
 ***
 
  **For instructions of use and other items, please navigate to various Wiki pages on the right hand menu!**
