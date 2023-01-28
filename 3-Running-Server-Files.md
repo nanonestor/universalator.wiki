@@ -8,8 +8,12 @@
 * Place the `Universalator.bat` file in the same folder as server files and run.  Answer prompts to enter version settings.
 
 ***
+![basic server files](https://github.com/nanonestor/universalator/raw/images/basicserver1.JPG)
 
-![basic server files](https://github.com/nanonestor/universalator/raw/images/basicserver1.JPG)  
+<p align="center">
+  <img src="https://github.com/nanonestor/universalator/raw/images/basicserver1.JPG" />
+</p>
+
 **Minimum required files** (above) - a folder with mods and a copy of the _Universalator_ BAT script file.
 
     When not including any 'configs' files (as below) all mods will generate their default configs files on first launch.
