@@ -8,43 +8,34 @@ Button downloads latest version inside a ZIP file.
 
 ***
 
-## System requirements
+# System requirements
 
 * **Windows versions 10 and newer is required** (currently).
 
-## Setup
+# Setup
 
 > Basically there is no setup required!  
 >  
-> The only thing _actually_ required (described below) will - if not detected - trigger the script to ask to automatically download and launch the installer for 7-zip. (Or you may go download install it yourself manually.)
+> As described below the only additional software needed is automatically obtained by the scipt.
 
 ***
 
-`7-zip`
+`7-zip (automatic)`
 
-* The **ZIP program 7-zip** is used and **required** to be installed.  
-It MUST be installed to the default location of -  **C:\Program Files\7-zip\\**
+* A special command line version of the **ZIP program 7-zip** is used to operate some functions of the Universalator script.  
+It's automatically downloaded by the script and operates as a standalone file. (It's stored in the \java folder which gets created.)
 
 
-If you don't currently have 7-zip installed there are two options for getting it:
-
-1. Allow the Universalator script to download and launch for you a copy of the Windows MSI installer for **7-zip**.  
-_OR_
-2. Install the Windows 64-bit version of 7-zip yourself by getting and using an installer from <https://www.7-zip.org/>.
-
-![7zip screen](https://github.com/nanonestor/universalator/blob/images/7zip.JPG)
-
-> (7-Zip is utilized instead of Windows installed unzip tools because it is significantly faster when doing multiple operations quickly - as this script does when scanning mod files.)
 
 ***
 
-`Java`
+`Java (automatic)`
 
 * Java is handled automatically by the script file - it downloads and utilizes it's own copy.  It doesn't 'install' these obtained java files to your OS or change any settings - it simply unzips them to a folder inside the server folder, and then uses them to launch the server files!
 
 ***
 
-## Getting the Universalator script file
+# Getting the Universalator script file
 
 Click the download button to get the latest version
 
