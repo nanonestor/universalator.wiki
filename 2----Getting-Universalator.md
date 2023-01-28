@@ -1,5 +1,4 @@
-
-***
+# Download
 
 [![Download Latest Version](https://github.com/nanonestor/universalator/blob/images/download-button3.png?raw=true)](https://github.com/nanonestor/universalator/archive/refs/heads/latest.zip)
 
@@ -35,13 +34,7 @@ It's automatically downloaded by the script and operates as a standalone file. (
 
 ***
 
-# Getting the Universalator script file
-
-Click the download button to get the latest version
-
-[![Download Latest Version](https://github.com/nanonestor/universalator/blob/images/download-button3.png?raw=true)](https://github.com/nanonestor/universalator/archive/refs/heads/latest.zip)
-
-_OR_
+# Alternative Download
 
 * **Navigate** to the Github code tab for the Universalator project - <https://github.com/nanonestor/universalator>
 
