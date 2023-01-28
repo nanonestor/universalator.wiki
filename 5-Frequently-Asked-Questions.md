@@ -1,1 +1,29 @@
-tbd
+* "How does the Universalator script detect client-side mods?"
+
+    * Client-side mods detection is currently done in two different ways.  
+        * Forge mods - Each mod file has the mods.toml (or mcmod.info depending on the Minecraft version) extracted using the zip program, then the modIDs are read and stored into a list.  That list is compared to a downloaded master client-side mod list curated by the author - which is stored on github.
+        * Fabric mods - Each mod file has the fabric.mod.json file extracted using the zip program, then the modIDs for mods with the "environment": "client" value are stored to a list.  Also - a list is likewise made of all mod's dependency values.  The client list is cross referenced to remove mods from that list which are required as dependencies of all of the mods. (There are lots of server sided mods that mark client side mods as dependencies!)
+
+***
+
+* "Why does the Client-side mod detection remove all client side mods? - There are lots that self-disable on servers anyways."
+
+    * Because the method of detection uses modIDs which is very efficient compared to making file name lists, and the fact that the same mod may crash servers in one version and not another version - it's simply easier to remove them all.  The master client side list for Forge is carefully maintained to only include client side mods that really have no function at all when placed on server side.  The Fabric detection method ensures that only mods really not needed likewise will be removed.
+
+***
+
+* "May I include this script file in my own server pack?"
+
+    * Absolutely!  This is a recommended use for it and the file may be copied and/or altered for your own use.
+
+***
+
+* "I thought BAT Script files are only a few lines of code - this has more than 2000!  That can't be right."
+
+    * It's perfectly acceptable that a script has this many lines.  Keep in mind of all of the features that the 'program' has.  Go ahead and view the code in the project 'code' section.  Also note that a large portion of the file is dedicated to documentation comments and the user interface printed to screen.
+
+***
+
+* "Will other modloader support be added such as Quilt?"
+
+    * Quilt is still currently self-described as being in beta state.  If it becomes more of a release state (or any other modloader) - support will be considered and likely added.
