@@ -15,7 +15,7 @@
 
 **Minimum required files** (above) - a folder with mods and a copy of the _Universalator_ BAT script file.
 
-    When not including any 'configs' files (as below) all mods will generate their default configs files on first launch.
+    If not including any 'configs' files (as below) all mods will generate their default configs files on first launch.
 
 <p align="center">
   <img src="https://github.com/nanonestor/universalator/raw/images/fancyserver1.JPG" />
