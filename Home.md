@@ -18,7 +18,7 @@ The goal of the Universalator project is to be an all-in-one script solution for
 Button downloads latest version inside a ZIP file.  
 [(Go to Latest version code on Github)](https://github.com/nanonestor/universalator/tree/latest)
 
-[![Download Latest Version](https://github.com/nanonestor/universalator/blob/images/download-button3.png?raw=true)](https://github.com/nanonestor/universalator/raw/latest/Universalator17.bat)
+[![Download Latest Version](https://github.com/nanonestor/universalator/blob/images/download-button3.png?raw=true)](https://github.com/nanonestor/universalator/raw/latest/Universalator17.bat?raw=true)
 
 ***
 
