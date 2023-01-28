@@ -17,7 +17,7 @@ The goal of the Universalator project is to be an all-in-one script solution for
 
 * **Launches** server files.  Can be used to run any server pack!
 
-    * (optionally) **Scans mod files** for mods which are **required client side only** - can sequester found files which _may_ prevent server from launching successfully.
+    * (optionally) **Scans mod files** for mods which are **required client side only** - can then move these out which _might_ prevent server from launching successfully.
 
     * Downloads and **installs server files** for virtually all Forge and Fabric versions.
 
