@@ -8,7 +8,7 @@
 
 * "Why does the Client-side mod detection remove all client side mods? - There are lots that self-disable on servers anyways."
 
-    * Because the method of detection uses modIDs which is very efficient compared to making file name lists, and the fact that the same mod may crash servers in one version and not another version - it's simply easier to remove them all.  The master client side list for Forge is carefully maintained to only include client side mods that really have no function at all when placed on server side.  The Fabric detection method ensures that only mods really not needed likewise will be removed.
+    * Because of the method of detection that uses modIDs (which is very efficient compared to making file name lists), and the fact that the same mod may crash servers in one version and not another version - it's simply easier to remove them all.  The master client side list for Forge is carefully maintained to only include client side mods that really have no function at all when placed on server side.  The Fabric detection method ensures that only mods really not needed likewise will be removed.
 
 ***
 
