@@ -1,6 +1,6 @@
-# Welcome to the Universalator Wiki
+# Universalator - A modded Minecraft Server installer/launcher script file
 
-The **Universalator** is a script which can be used to **install** and **launch** modded Minecraft server files on PCs.  
+The **Universalator** is a file (BAT script) which can be used to **install** and **launch** modded Minecraft server files on PCs.  
 
 A straightforward user interface allows customizing the desired modloader (Forge, Fabric, etc.) and Minecraft version to be used, as well as a few other parameters.
 
