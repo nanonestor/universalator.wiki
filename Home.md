@@ -38,4 +38,11 @@ Button downloads latest version inside a ZIP file.
 
 ***
 
+# Support
+
+Support can be found at the Discord home for the project:
+
+[![Download Latest Version](https://github.com/nanonestor/universalator/raw/images/small-logo.jpg)](https://discord.gg/SZqE9qxh3E)
+
+
 ***
