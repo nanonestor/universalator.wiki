@@ -15,16 +15,22 @@ The goal of the Universalator project is to be an all-in-one script solution for
 
 ## Functions the Universalator can perform:
 
-* **Launches** server files.  Can be used to run any server pack!
+* <ins>**Installs** server files</ins> for virtually all Forge and Fabric versions!
 
-    * (optionally) **Scans mod files** for mods which are **required client side only** - can then move these out which _might_ prevent server from launching successfully.
+* <ins>**Launches** server files.  Can be used to run any server pack!
 
-    * Downloads and **installs server files** for virtually all Forge and Fabric versions.
+    * <ins>**Scans mod files**</ins> for mods which are **required client side only** - can then move these out which _might_ prevent server from launching successfully.  
+_(Optional)_
 
-    * Downloads and unpacks **Java** files from [Adoptium](https://adoptium.net/) - a free and open source publisher of Java. (It uses these Java files to launch the server - it does not alter any existing Java setup on your computer!)
+    * <ins>**Java automatically used**</ins> from [Adoptium](https://adoptium.net/) - a free and open source publisher of Java.  
+(It uses these Java files to launch the server - it does not alter any existing Java setup on your computer!)
 
 
-* **Detects problems** with operating system setup, server folder setup, and several other potential issues.
+* <ins>**Detects problems** with:  
+    * Operating system setup
+    * Folder location issues
+    * Various server file settings
+
 ***
 
  **For instructions of use and other items, please navigate to various Wiki pages on the right hand menu!**
