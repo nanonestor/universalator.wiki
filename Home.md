@@ -42,7 +42,7 @@ Button downloads latest version inside a ZIP file.
 
 Support can be found at the Discord home for the project:
 
-[![Download Latest Version](https://github.com/nanonestor/universalator/raw/images/small-logo.jpg)](https://discord.gg/SZqE9qxh3E)
+[![Download Latest Version](https://github.com/nanonestor/universalator/raw/images/discord-logo.jpg)](https://discord.gg/SZqE9qxh3E)
 
 
 ***
