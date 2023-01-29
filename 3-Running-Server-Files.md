@@ -43,17 +43,16 @@ Example server files after first launch (above).  Note settings file `settings-u
 
 * It is absolutely essential that you understand the basics of using a file browser.  Windows comes with a file browser named 'File Explorer'.  
 
-> [Wiki - Georgetown University - working with File Explorer](https://uis.georgetown.edu/file-explorer/)
->
-> [Wiki - GCFGlobal Windows basics](https://edu.gcfglobal.org/en/windowsbasics/working-with-files/1/)
->
-> [Wiki - Windows Central - Getting the most out of File Explorer](https://www.windowscentral.com/how-get-most-out-file-explorer-windows-10)
+> [Wiki - Georgetown University - working with File Explorer](https://uis.georgetown.edu/file-explorer/)  
+> [Wiki - GCFGlobal Windows basics](https://edu.gcfglobal.org/en/windowsbasics/working-with-files/1/)  
+> [Wiki - Windows Central - Getting the most out of File Explorer](https://www.windowscentral.com/how-get-most-out-file-explorer-windows-10)  
 
 
 
 * It is HIGHLY recommended to show file extensions in your file browser.  For example - instead of only seeing a file named `myfile` or `universalator` see the file with it's actual extension - `myfile.txt` or `universalator.bat`.
 
-> [Link to article showing how to enable viewing file extensions - (Windows Central)](https://www.windowscentral.com/how-get-most-out-file-explorer-windows-10#show_extensions_fileexplorer_windows10:~:text=and%20network%20shares.-,How%20to%20show%20file%20extensions%20in%20File%20Explorer,-To%20show%20extensions)
+> [Link to article showing how to enable viewing file extensions - (Adobe help)](https://helpx.adobe.com/x-productkb/global/show-hidden-files-folders-extensions.html)  
+> [Link to article showing how to enable viewing file extensions - (Windows Central)](https://www.windowscentral.com/how-get-most-out-file-explorer-windows-10#show_extensions_fileexplorer_windows10:~:text=and%20network%20shares.-,How%20to%20show%20file%20extensions%20in%20File%20Explorer,-To%20show%20extensions)  
 
 ## Starting from scratch - making your own server folder
 
