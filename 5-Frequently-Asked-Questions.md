@@ -1,3 +1,25 @@
+* "Is there a list of all of the different features that the script contains?
+
+   * Here is a list of most features - there may be others added or removed depending on the version
+        * Installs server files if not present yet.
+
+        * Downloads Java files if not present yet.  These files are stored inside the same server folder and do not change any system-wide settings.
+
+        * Scans (optionally) for mods which are needed client-side only.  Many client-side only needed mods can crash servers when present - this is a very handy feature. It can detect and remove them from the server folder.
+
+        * Detects many potential issues
+            * Checks for environmental variables being set which may override server settings
+            * Detects issues with Windows CMD and powershell functions/setup
+            * Checks and corrects server.properties file for settings with known issues
+            * Checks OS Version
+            * Checks folder path for being in locations which may cause problems
+
+        * Launches server files once setup and installation is complete.
+
+        * If settings and all needed files are detected on being run - skips setup steps and launches server files.
+
+***
+
 * "How does the Universalator script detect client-side mods?"
 
     * Client-side mods detection is currently done in two different ways.  
