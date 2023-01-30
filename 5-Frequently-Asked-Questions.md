@@ -13,6 +13,8 @@
             * Checks and corrects server.properties file for settings with known issues
             * Checks OS Version
             * Checks folder path for being in locations which may cause problems
+            * Checks server.properties file for potential issues such as server-ip= being  set and a few other settings
+            * Checks the port which is set in server.properties to see if it's already in use
 
         * Launches server files once setup and installation is complete.
 
