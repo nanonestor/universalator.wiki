@@ -2,9 +2,11 @@
 
    * If you have doubts about this it is highly recommended finding a trusted person or group who understand the code (batch script) and have them take a look / give their opinion.  
 
-     The [<ins>**code for the latest version**</ins>](https://github.com/nanonestor/universalator/tree/latest) which is linked to the download buttons is always publicly visible here on Github, as well as archived older versions.
+     The [<ins>**code for the latest version**</ins>](https://github.com/nanonestor/universalator/tree/latest) which is linked to the download buttons is always publicly visible here on Github, as well as archived older versions.  The option is always there to have a copy of the script file published here that you use in servers / server packs instead of copies distributed by other sources.
 
-   * It could be argued that because the code is always publicly visible for community and peer review - many files used and downloaded by Minecraft mods themselves are more of a risk because many mod authors don't share their source code publicly.  I would suggest that the real question about safety is whether you trust the source that provides you with a given piece of software.
+   * It could be argued that because the code is always publicly visible for community and peer review - many files used and downloaded by Minecraft mods themselves are more of a risk because many mod authors don't share their source code publicly.  
+
+     I would suggest that the real question about safety is whether you trust the source that provides you with a given piece of software, or the person/group who you take safety advice from.
 
 ***
 
