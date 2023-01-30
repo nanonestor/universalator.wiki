@@ -1,3 +1,12 @@
+* <ins>Is the Universalator script file safe to use?</ins>
+
+   * If you have doubts about this it is highly recommended finding a trusted person or group who understand the code (batch script) and have them take a look / give their opinion.  
+The [<ins>**code for the latest version**</ins>](https://github.com/nanonestor/universalator/tree/latest) which is linked to the download buttons is always publicly visible here on Github, as well as archived older versions.
+
+   * It could be argued that because the code is always publicly visible for community and peer review - many files used and downloaded by Minecraft mods themselves are more of a risk because many mod authors don't share their source code publicly.  I would suggest that the real question about safety is whether you trust the source that provides you with a given piece of software.
+
+***
+
 * <ins>Is there a list of all of the different features that the script contains?</ins>
 
    * Here is a list of most features - there may be others added or removed depending on the version
