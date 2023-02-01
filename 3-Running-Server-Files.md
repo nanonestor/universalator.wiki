@@ -64,17 +64,22 @@ This will be sure to save world data correctly.
 Closing the server window with the window x or ending it with Windows task manager may result in lost data.  
 
 ***
-Final notes -  
+<ins>Final notes</ins> -  
 
-* Once closed the server can be restarted again by running the same Universalator.bat file!  If the file universalator-settings.txt is present (see below) then settings entry will be skipped and the server will go straight to launching!
+* Once closed the server can be restarted again by running the same `Universalator.bat` file!  If the file universalator-settings.txt is present (see below) then settings entry will be skipped and the server will go straight to launching!
 
-* After the first launch a file named `settings-universalator.txt` will be created which is where settings are stored and may be changed.
+* After the first launch a file named `settings-universalator.txt` will be created which is where settings are stored and may be changed.  
+    This txt file can be edited to change settings as wanted - for example changing the Forge or Fabric version to be used, or Java version.
 
 <p align="center">
   <img src="https://github.com/nanonestor/universalator/raw/images/fullserver3.JPG" />
 </p>
 
 Example server files after first launch (above).  Note settings file `settings-universalator.txt` now exists!
+
+***
+
+***
 
 ***
 
