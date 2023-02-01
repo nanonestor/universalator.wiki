@@ -11,19 +11,23 @@
 
 ***
 
+* **Required files (minimum)** (above) - a 'mods' folder (with mod files inside) and a copy of the _Universalator_ BAT script file.
+
 <p align="center">
   <img src="https://github.com/nanonestor/universalator/raw/images/basicserver1.JPG" />
 </p>
 
-**Minimum required files** (above) - a 'mods' folder (with mod files inside) and a copy of the _Universalator_ BAT script file.
+
 
     If not including any 'configs' files (as below) all mods will generate their default configs files on first launch.
+
+* **Required files (plus extra files for more customization)**
 
 <p align="center">
   <img src="https://github.com/nanonestor/universalator/raw/images/fancyserver1.JPG" />
 </p>
 
-**Fancy setup** (above) with additional folders / files for more customizations.
+
 
 ***
 
