@@ -42,3 +42,18 @@ This message means the script detected that basic command functions for your Win
     - Click/select the variable named **Path** (or PATH) and then click the **Edit** button below.
     - Click the **new** button and enter the location:
 `C:\Windows\SysWow64\`
+
+
+***
+
+## No Window opens when trying to run the Universalator.bat script file.
+
+First - Check to see if command windows will open at all for you by searching windows for CMD and clicking to open item 'Command Prompt'.
+
+* Try the same repair procedures as troubleshooting for **CMD / Command Prompt not working correctly** except:
+
+    * If attempting the **System File Checker tool (SFC)** repair procedure:  
+**Instead** of opening a CMD / Command window,  try and open a **powershell** window to enter the same commannds.  
+Windows search the word 'powershell', right click the Powershell item, and select 'run as adminstrator'.
+
+* If the repair procedures mentioned above fail - it's possible you have a CMD hook keeping your command prompt from working correctly.  Visit the Universalator home discord (link above) for support, seek additional tools to remedy it, or reinstall Windows.
