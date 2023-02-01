@@ -7,7 +7,7 @@ This is needed for connecting Minecraft servers (vanilla or modded) to the outsi
 
 It is required that you set up port forwarding on your network router.  Because different routers have different setup windows or use proprietary apps to configure - there is no specific guide with pictures that can be given.
 
--The **default** Minecraft **port** to be used is **25565**
+-The **default** Minecraft **port** is **25565**.  Enter this unless you are setting up a custom port in the server.properties file.
 
 -The IP to be entered as forwarded in the router settings is the host computer's **local IPv4 address**.  To find it open a Command prompt (CMD) and enter `ipconfig`.  
 
