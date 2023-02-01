@@ -18,6 +18,10 @@ If it fails too see the port then try restarting your router and computer and tr
 
 ***
 
+<ins>**[Note that the IP users outside the network will use to connect to the server will depend on their location as described here.](https://github.com/nanonestor/universalator/wiki/3-Running-Server-Files#:~:text=The%20IP%20address%20to%20be%20used%20does%20depend%20on%20the%20location%20of%20the%20client%20wanting%20to%20connect%3A)**</ins>
+
+***
+
 # Quick Summary - Running Server Files
 
 * 1- Create a server folder 
@@ -64,9 +68,9 @@ After the server files finish loading - Players may join the server through the 
 The IP address to be used does depend on the location of the client wanting to connect:  
 
 * Clients **outside** the current router network use the **PUBLIC IPv4 ADDRESS** (and port being used).  
-`Example Public - 272.45.56.93:25565`
+`Example Public IP:port - 272.45.56.93:25565`
 * Clients **inside** the current router network use the **INTERNAL IPv4 ADDRESS** (and port being used).  
-`Example Internal - 10.0.0.145:25565`
+`Example Internal IP:port - 10.0.0.145:25565`
 * Clients on the **same computer** use the word '**localhost**' (or the above internal IP address and port)  
 `localhost`
 ***
