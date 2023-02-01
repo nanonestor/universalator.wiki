@@ -28,11 +28,12 @@
 
 * 3- Run the **Universalator.bat** file.  Follow the questions / prompts the script asks for setup.
 
+**If you are shown any error messages see the <ins>[Troubleshooting Section](https://github.com/nanonestor/universalator/wiki/4-Troubleshooting)</ins> of this wiki.**
+
 ![Welcome screen](https://github.com/nanonestor/universalator/raw/images/welcome.JPG)
 
-**If you are shown any error messages see the [Troubleshooting Section](https://github.com/nanonestor/universalator/wiki/4-Troubleshooting) of this wiki.**  
-**If you are shown any error messages see the [Troubleshooting Section](https://github.com/nanonestor/universalator/wiki/4-Troubleshooting) of this wiki.**  
-**If you are shown any error messages see the [Troubleshooting Section](https://github.com/nanonestor/universalator/wiki/4-Troubleshooting) of this wiki.**  
+**If you are shown any error messages see the <ins>[Troubleshooting Section](https://github.com/nanonestor/universalator/wiki/4-Troubleshooting)</ins> of this wiki.**  
+**If you are shown any error messages see the <ins>[Troubleshooting Section](https://github.com/nanonestor/universalator/wiki/4-Troubleshooting)</ins> of this wiki.**    
 
 ***
 
