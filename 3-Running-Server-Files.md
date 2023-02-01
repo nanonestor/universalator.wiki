@@ -13,11 +13,9 @@
 
 * 3- **Required files (minimum)** (above) - a 'mods' folder (with mod files inside) and a copy of the _Universalator_ BAT script file.
 
-<p align="left">
+<p align="center">
   <img src="https://github.com/nanonestor/universalator/raw/images/basicserver1.JPG" />
 </p>
-
-
 
     If not including any 'configs' files (as below) all mods will generate their default configs files on first launch.
 
@@ -34,7 +32,41 @@
 
 ![Welcome screen](https://github.com/nanonestor/universalator/raw/images/welcome.JPG)
 
+**If you are shown any error messages see the [Troubleshooting Section](https://github.com/nanonestor/universalator/wiki/4-Troubleshooting) of this wiki.**  
+**If you are shown any error messages see the [Troubleshooting Section](https://github.com/nanonestor/universalator/wiki/4-Troubleshooting) of this wiki.**  
+**If you are shown any error messages see the [Troubleshooting Section](https://github.com/nanonestor/universalator/wiki/4-Troubleshooting) of this wiki.**  
+
 ***
+
+* 5- Once required installation and setup has been completed, the script will launch the server files!  
+You should see a lot of messages which eventually stop shortly after seeing messages about 'Preparing spawn area: %'.
+
+`Note - often a few other processes happen after 'Preparing spawn area: %' reaches 100% / completes which may put the messages out of view in the console.  If you think the server may have either finished loading or frozen and aren't sure - scroll up in the console messages and see if you simply missed seeing the spawn area % messages.`
+
+![Done](https://github.com/nanonestor/universalator/raw/images/worlddone.JPG)
+
+After the server files finish loading - Players may join the server through the modded Minecraft client multiplayer screen - add the IP address being used as a server - and connect.  
+
+The IP address to be used does depend on the location of the client wanting to connect:  
+
+* Clients **outside** the current router network use the **PUBLIC IPv4 ADDRESS** (and port being used).  
+`Example Public - 272.45.56.93:25565`
+* Clients **inside** the current router network use the **INTERNAL IPv4 ADDRESS** (and port being used).  
+`Example Internal - 10.0.0.145:25565`
+* Clients on the **same computer** use the word '**localhost**' (or the above internal IP address and port)  
+`localhost`
+***
+If the above was successful you should now be able to play and use your server!  
+
+To close it - it is best to enter into the console window ` /stop `  
+This will be sure to save world data correctly.  
+
+Closing the server window with the window x or ending it with Windows task manager may result in lost data.  
+
+***
+Final notes -  
+
+* Once closed the server can be restarted again by running the same Universalator.bat file!  If the file universalator-settings.txt is present (see below) then settings entry will be skipped and the server will go straight to launching!
 
 * After the first launch a file named `settings-universalator.txt` will be created which is where settings are stored and may be changed.
 
