@@ -38,7 +38,7 @@ It's automatically downloaded by the script and operates as a standalone file. (
 
 * **Navigate** to the Github code tab for the Universalator project - <https://github.com/nanonestor/universalator>
 
-* Select the **branch** of files for the version you'd like to download (drop-down menu which by default is 'main'). Newest is always recommended.
+* Select the **branch** of files for the version you'd like to download (drop-down menu). The branch named 'Latest' is always recommended.
 
 * Click the green button labeled **(<> Code)**, then click **'Download ZIP'**.
 
