@@ -23,14 +23,15 @@ This message means the script detected that basic command functions for your Win
 
 * Use Windows System File Checker tool (SFC) <ins>[as described here by Microsoft.](https://support.microsoft.com/en-us/topic/use-the-system-file-checker-tool-to-repair-missing-or-corrupted-system-files-79aa86cb-ca52-166a-92a3-966e85d4094e)</ins>  
 
-    - Open a Windows command prompt (press the Windows key or click Windows search, and then search 'cmd'.  
-    - First enter the command:  
+    - Open a Windows **command prompt** (press the Windows key or click Windows search, and then search '**cmd**'.  
+    - Click the option to '**run as administrator**' _OR_ right click the option and click 'run as administrator'.  
+    - First **enter** the command:  
 `DISM.exe /Online /Cleanup-image /Restorehealth`  
-Wait for the tool to finish.  
-    - Next enter the command:  
+**Wait** for the tool to finish.  
+    - Next **enter** the command:  
 `SFC /scannow`  
-Wait for the tool to finish.
-    - It's recommended to restart your computer to let any system updates / changes take effect.
+**Wait** for the tool to finish.
+    - It's recommended to **restart your computer** to let any system updates / changes take effect.
     - Try running the `Universalator.bat` file again.
 
 * Manually add the Windows commands location to your system PATH environmental variable.  
