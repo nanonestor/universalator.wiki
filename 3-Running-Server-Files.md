@@ -3,6 +3,8 @@
 
 # First - Set up port forwarding
 
+This is needed for connecting Minecraft servers (vanilla or modded) to the outside of home router networks in one way or another.
+
 It is required that you set up port forwarding on your network router.  Because different routers have different setup windows or use proprietary apps to configure - there is no specific guide with pictures that can be given.
 
 -The **default** Minecraft **port** to be used is **25565**
