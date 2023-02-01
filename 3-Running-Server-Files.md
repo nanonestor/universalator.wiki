@@ -7,19 +7,17 @@
 
 * 1- Create a server folder 
 
-* 2- Place the `Universalator.bat` script file and server folders/files in this folder and run script file.  Answer prompts to enter version settings.
-
 ***
 
-* 3- **Required files (minimum)** (above) - a 'mods' folder (with mod files inside) and a copy of the _Universalator_ BAT script file.
+* 2- Place the `Universalator.bat` script file and server folders/files in this folder.  
+
+**Required files (minimum)** (above) - a 'mods' folder (with mod files inside) and a copy of the _Universalator_ BAT script file.
 
 <p align="center">
-  <img src="https://github.com/nanonestor/universalator/raw/images/basicserver1.JPG" />
+  <img src="https://github.com/nanonestor/universalator/raw/images/basicserver1.JPG">
 </p>
 
-    If not including any 'configs' files (as below) all mods will generate their default configs files on first launch.
-
-* 3- **Required files (plus extra files for more customization)**
+**Required files (plus extra files for more customization)**
 
 <p align="center">
   <img src="https://github.com/nanonestor/universalator/raw/images/fancyserver1.JPG" />
@@ -28,7 +26,7 @@
 
 ***
 
-* 4- Run the **Universalator.bat** file.  Follow the questions / prompts the script asks for setup.
+* 3- Run the **Universalator.bat** file.  Follow the questions / prompts the script asks for setup.
 
 ![Welcome screen](https://github.com/nanonestor/universalator/raw/images/welcome.JPG)
 
@@ -38,7 +36,7 @@
 
 ***
 
-* 5- Once required installation and setup has been completed, the script will launch the server files!  
+* 4- Once required installation and setup has been completed, the script will launch the server files!  
 You should see a lot of messages which eventually stop shortly after seeing messages about 'Preparing spawn area: %'.
 
 `Note - often a few other processes happen after 'Preparing spawn area: %' reaches 100% / completes which may put the messages out of view in the console.  If you think the server may have either finished loading or frozen and aren't sure - scroll up in the console messages and see if you simply missed seeing the spawn area % messages.`
