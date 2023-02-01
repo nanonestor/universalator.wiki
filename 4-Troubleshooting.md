@@ -56,4 +56,7 @@ First - Check to see if command windows will open at all for you by searching wi
 **Instead** of opening a CMD / Command window,  try and open a **powershell** window to enter the same commannds.  
 Windows search the word 'powershell', right click the Powershell item, and select 'run as adminstrator'.
 
-* If the repair procedures mentioned above fail - it's possible you have a CMD hook keeping your command prompt from working correctly.  Visit the Universalator home discord (link above) for support, seek additional tools to remedy it, or reinstall Windows.
+* If the repair procedures mentioned above fail - it's possible you have a CMD hook keeping your command prompt from working correctly.  Options:
+    - Visit the Universalator home discord for support. **(link above)**  
+    - Seek additional tools to remedy it.  
+    - Reinstall Windows.  
