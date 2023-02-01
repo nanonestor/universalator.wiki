@@ -19,7 +19,7 @@ The goal of the Universalator project is to be an all-in-one script solution for
 
 * <ins>**Launches** server files.  Can be used to run any server pack!
 
-    * <ins>**Scans mod files**</ins> for mods which are **required client side only** - can then move these out which _might_ prevent server from launching successfully.  
+    * <ins>**Scans mod files** (optional)</ins> for mods which are **required client side only** - can then move these out which _might_ prevent server from launching successfully.  
 _(Optional)_
 
     * <ins>**Java automatically used**</ins> from [Adoptium](https://adoptium.net/) - a free and open source publisher of Java.  
