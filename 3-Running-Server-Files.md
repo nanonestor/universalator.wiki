@@ -21,7 +21,7 @@ It is required that you set up port forwarding on your network router.  Because 
 
 ***
 
-<ins>**[Note that the IP users _outside_ the network will use to connect to the server will depend on their location as described here.](https://github.com/nanonestor/universalator/wiki/3-Running-Server-Files#:~:text=The%20IP%20address%20to%20be%20used%20does%20depend%20on%20the%20location%20of%20the%20client%20wanting%20to%20connect%3A)**</ins>
+<ins>**[Note - The IP users _outside_ the network will use to connect to the server will depend on their location as described here.](https://github.com/nanonestor/universalator/wiki/3-Running-Server-Files#:~:text=The%20IP%20address%20to%20be%20used%20does%20depend%20on%20the%20location%20of%20the%20client%20wanting%20to%20connect%3A)**</ins>
 
 ***
 
