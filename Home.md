@@ -8,7 +8,7 @@ The **Universalator** is a file (BAT script) which can be used to **install** an
 
 * Use it to launch existing published server packs on your PC!
 
-* Include it in server packs being published!
+* Include it in server packs to be published for others as a server files install/launch solution!
 
 A straightforward user interface allows customizing the desired modloader (Forge, Fabric, etc.) and Minecraft version to be used, as well as a few other parameters.
 
