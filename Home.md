@@ -4,11 +4,11 @@ The **Universalator** is a file (BAT script) which can be used to **install** an
 
 ![Example Settings](https://github.com/nanonestor/universalator/blob/images/Capture.JPG)
 
-* Use it to create custom servers
+* Use it to create custom servers on your PC!
 
-* Use it to launch existing published server packs
+* Use it to launch existing published server packs on your PC!
 
-* Include it in server packs being published 
+* Include it in server packs being published!
 
 A straightforward user interface allows customizing the desired modloader (Forge, Fabric, etc.) and Minecraft version to be used, as well as a few other parameters.
 
