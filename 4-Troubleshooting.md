@@ -41,8 +41,10 @@ This message means the script detected that basic command functions for your Win
     - In this window click  the '**Envornment variables**' button.
     - Click/select the variable named **Path** (or PATH) and then click the **Edit** button below.
     - Click the **new** button and enter the location:
-`C:\Windows\SysWow64\`
-
+`C:\Windows\SysWow64\`  
+    - Click 'OK' on the windows for this 'edit' window, 'OK' for the 'Environment Variables' window, and 'OK' for the 'System Properties' window.  You must click OK on all 3 of these windows or else changes will not apply!
+    - Restart your computer.
+    - Try running the `Universalator.bat` file again.
 
 ***
 
