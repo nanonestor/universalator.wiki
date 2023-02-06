@@ -38,7 +38,7 @@
 
     * Client-side mods detection is currently done in two different ways.  
         * Forge mods - Each mod file has the mods.toml (or mcmod.info depending on the Minecraft version) extracted using the zip program, then the modIDs are read and stored into a list.  That list is compared to a downloaded master client-side mod list curated by the author - which is stored on github.
-        * Fabric mods - Each mod file has the fabric.mod.json file extracted using the zip program, then the modIDs for mods with the "environment": "client" value are stored to a list.  Also - a list is likewise made of all mod's dependency values.  The client list is cross referenced to remove mods from that list which are required as dependencies of all of the mods. (There are lots of server sided mods that mark client side mods as dependencies!)
+        * Fabric mods - Each mod file has the fabric.mod.json file extracted using the zip program, then the modIDs for mods with the "environment": "client" value are stored to a list.  Also - a list is likewise made of all mod's dependency values.  The client list is then cross referenced with the list of mods required as dependencies - and a final list is created of client mods that aren't also required as deps. (There are lots of server sided mods that mark client side mods as dependencies!)
 
 ***
 
