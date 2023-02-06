@@ -4,7 +4,7 @@
 
      The [<ins>**code for the latest version**</ins>](https://github.com/nanonestor/universalator/tree/latest) which is linked to the download buttons is always publicly visible here on Github, as well as archived older versions.  The option is always there to directly obtain and use a copy of the script file published here that you use in your servers / server packs instead of copies distributed by other sources.
 
-   * It could be argued that because the code is always publicly visible for community and peer review - many files used and downloaded by Minecraft mods themselves are more of a risk because many mod authors don't share their source code publicly.  
+   * It could be argued that because the code is always publicly visible for community and peer review it's 'safer' in the sense that what the code is doing is transparent.  Counter to this - many commonly used Minencraft mods have code which is either not published and/or impossible to decrypt - meaning many mods commonly used are running code unknown except to the authors.
 
      I would suggest that the real question about safety is whether you trust the source that provides you with a given piece of software, or the person/group who you take safety advice from.
 
