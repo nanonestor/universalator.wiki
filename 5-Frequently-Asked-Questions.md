@@ -1,4 +1,4 @@
-* <ins>Is the Universalator script file safe to use?</ins>
+* <ins>**Is the Universalator script file safe to use?**</ins>
 
    * If you have doubts about this it is highly recommended finding a trusted person or group who understand the code (batch script) and have them take a look / give their opinion.  
 
@@ -10,7 +10,7 @@
 
 ***
 
-* <ins>Is there a list of all of the different features that the script contains?</ins>
+* <ins>**Is there a list of all of the different features that the script contains?**</ins>
 
    * Here is a list of most features - there may be others added or removed depending on the version
         * Installs server files if not present yet.
@@ -34,7 +34,7 @@
 
 ***
 
-* <ins>How does the Universalator script detect client-side mods?</ins>
+* <ins>**How does the Universalator script detect client-side mods?**</ins>
 
     * Client-side mods detection is currently done in two different ways.  
         * Forge mods - Each mod file has the mods.toml (or mcmod.info depending on the Minecraft version) extracted using the zip program, then the modIDs are read and stored into a list.  That list is compared to a downloaded master client-side mod list curated by the author - which is stored on github.
@@ -42,7 +42,7 @@
 
 ***
 
-* <ins>Why does the Client-side mod detection remove all client side mods? - There are lots that self-disable on servers anyways."
+* <ins>**Why does the Client-side mod detection remove all client side mods?** - There are lots that self-disable on servers anyways."
 
     * Because of the method of detection that uses modIDs (which is very efficient compared to making file name lists), and the fact that the same mod may crash servers in one version and not another version - it's simply easier to remove them all.  The master client side list for Forge is carefully maintained to only include client side mods that really have no function at all when placed on server side.  The Fabric detection method ensures that only mods really not needed likewise will be removed.  
 
@@ -50,19 +50,19 @@
 
 ***
 
-* <ins>May I include this script file in my own server pack?</ins>
+* <ins>**May I include this script file in my own server pack?**</ins>
 
     * Absolutely!  This is a recommended use for it and the file may be copied and/or altered for your own use.  
         * The [Universalator](https://github.com/nanonestor/universalator/blob/latest/LICENSE.txt) uses the [GNU GPL 3 License](https://www.gnu.org/licenses/gpl-3.0.en.html) which allows redistribution and modification under the terms of the license.
         * The software downloaded for utility use - Java, 7-zip, and MiniUPnP each have their own licenses which are provided in the same locations as their files when obtained.
 ***
 
-* <ins>I thought BAT Script files are only a few lines of code - this has more than 2000!  That can't be right.</ins>
+* <ins>**I thought BAT Script files are only a few lines of code - this has more than 2000!**</ins>
 
     * It's perfectly acceptable that a script has this many lines.  Keep in mind of all of the features that the 'program' has.  Go ahead and view the code in the project 'code' section.  Also note that a large portion of the file is dedicated to documentation comments and the user interface printed to screen.
 
 ***
 
-* <ins>Will other modloader support be added such as Quilt?</ins>
+* <ins>**Will other modloader support be added such as Quilt?**</ins>
 
     * Quilt is still currently self-described as being in beta state.  If it becomes more of a release state (or any other modloader) - support will be considered and likely added.
