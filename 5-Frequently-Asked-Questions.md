@@ -54,6 +54,7 @@
 
     * Absolutely!  This is a recommended use for it and the file may be copied and/or altered for your own use :  
         * The [Universalator](https://github.com/nanonestor/universalator/blob/latest/LICENSE.txt) uses the [GNU GPL 3 License](https://www.gnu.org/licenses/gpl-3.0.en.html) which allows redistribution and modification under the terms of the license.
+            * [Link to short synopsis of what the license entails.](https://github.com/nanonestor/universalator/blob/latest/license/LICENSE-SYNOPSIS.txt)
         * The software downloaded for utility use - Java, 7-zip, and MiniUPnP each have their own licenses which are provided in the same locations as their files when obtained.
            (Spoiler alert - they're all free / open source programs)
 
