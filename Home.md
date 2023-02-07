@@ -21,21 +21,26 @@ The goal of the Universalator project is to be an all-in-one script solution for
 
 ## Functions the Universalator can perform:
 
-* <ins>**Installs** server files</ins> for virtually all Forge and Fabric versions!
+* <ins>**Installs** server files</ins> - for virtually all Forge and Fabric versions!
 
 * <ins>**Launches** server files.  Can be used to run any server pack!
+
+* <ins>**Java automatically used**</ins> from [Adoptium](https://adoptium.net/) - a free and open source publisher of Java.  
+(It uses these Java files to launch the server - it does not alter any existing Java setup on your computer!)
+
+* <ins>**Supports Port Forwarding using UPnP**</ins> - If network router being used has support for UPnP, port forwarding can be handled by this rather than manual setup in router settings!
 
     * <ins>**Scans mod files** (optional)</ins> for mods which are **required client side only** - can then move these out which _might_ prevent server from launching successfully.  
 _(Optional)_
 
-    * <ins>**Java automatically used**</ins> from [Adoptium](https://adoptium.net/) - a free and open source publisher of Java.  
-(It uses these Java files to launch the server - it does not alter any existing Java setup on your computer!)
 
 
-* <ins>**Detects problems** with:  
-    * Operating system setup
-    * Folder location issues
-    * Various server file settings
+    * <ins>**Detects problems** with:
+        * Operating system setup
+        * Folder location issues
+        * Various server file settings - such as bad settings in server.properties
+        * Other programs keeping desired port open
+        * Scans crash logs for various possible crash reasons
 
 ***
 
