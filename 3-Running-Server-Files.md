@@ -91,6 +91,7 @@ Closing the server window with the window x or ending it with Windows task manag
 
 * After the first launch a file named `settings-universalator.txt` will be created which is where settings are stored and may be changed.  
     This txt file can be edited to change settings as wanted - for example changing the Forge or Fabric version to be used, or Java version.
+    `Note - from version 2.0 and newer, the script has moved to a menu based system inside the program and settings can be changed directly while running.`
 
 <p align="center">
   <img src="https://github.com/nanonestor/universalator/raw/images/fullserver3.JPG" />
