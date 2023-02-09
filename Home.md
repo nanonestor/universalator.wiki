@@ -2,7 +2,7 @@
 
 The **Universalator** is a file (BAT script) which can be used to **install** and **launch** modded Minecraft server files on PCs.  
 
-![Example Settings](https://github.com/nanonestor/universalator/blob/images/Capture.JPG)
+![Example Settings](https://github.com/nanonestor/universalator/raw/images/menunew.JPG)
 
 * Use it to create custom servers on your PC!
 
