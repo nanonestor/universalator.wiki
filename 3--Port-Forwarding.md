@@ -1,13 +1,21 @@
+> To allow clients from outside your current home router network to connect to your server -  you must set up port forwarding.  
+>
+> As the name sounds - port forwarding means setting up your network router to forward the port connection a server is set to use   
+>   (from your computer through the network router).
+>
+* Below are options to set up port forwarding.
 
 ***
 
-# First - Set up port forwarding
+1. **Use the UPnP port forwarding feature that the Universalator script can enable.**
 
-This is needed for connecting Minecraft servers (vanilla or modded) to the outside of home router networks in one way or another.
+    Using the in-program menu, you can check your network to see if you have a router with UPnP functions.
 
 ***
 
-It is required that you set up port forwarding on your network router.  Because different routers have different setup windows or use proprietary apps to configure - there is no specific guide with pictures that can be given.
+2. **Access your network router's configuration settings and enter a port forwarding entry/rule.**
+
+    `Because different routers have different setup windows or use proprietary apps to configure - there is no specific guide with pictures that can be given how to log in or navigate the settings screen.`
 
 - The **default** Minecraft **port** is **25565**.  Enter this unless you are setting up a custom port in the server.properties file.
 
