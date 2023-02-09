@@ -24,9 +24,14 @@
 
 * 3- Run the **Universalator.bat** file.  Follow the questions / prompts the script asks for setup.
 
-**If error messages shown see the <ins>[Troubleshooting Section](https://github.com/nanonestor/universalator/wiki/4-Troubleshooting)</ins> of this wiki.**
+If no settings are yet entered - enter 'S' in the main menu and enter the required settings for your server mods to be run with.  
+There is also the UPnP menu if you are choosing to set up automatic port forwarding using UPnP.
 
-![Welcome screen](https://github.com/nanonestor/universalator/raw/images/welcome.JPG)
+After any settings are entered - Java and RAM/memory settings can be altered individually,  or you can choose full setup 'S' once again to run through and re-enter all settings once again.
+
+![Welcome screen](https://github.com/nanonestor/universalator/raw/images/menunew.JPG)
+
+Once you are satisfied with your settings - you can enter 'L' to launch the server with the settings chosen.  Any server or java files detected as not present yet will downloaded and installed.
 
 **If error messages shown see the <ins>[Troubleshooting Section](https://github.com/nanonestor/universalator/wiki/4-Troubleshooting)</ins> of this wiki.**  
 **If error messages shown see the <ins>[Troubleshooting Section](https://github.com/nanonestor/universalator/wiki/4-Troubleshooting)</ins> of this wiki.**    
@@ -61,11 +66,12 @@ Closing the server window with the window x or ending it with Windows task manag
 ***
 <ins>Final notes</ins> -  
 
-* Once closed the server can be restarted again by running the same `Universalator.bat` file!  If the file universalator-settings.txt is present (see below) then settings entry will be skipped and the server will go straight to launching!
+* Once closed the server can be restarted again by running the same `Universalator.bat` file!
 
 * After the first launch a file named `settings-universalator.txt` will be created which is where settings are stored and may be changed.  
-    This txt file can be edited to change settings as wanted - for example changing the Forge or Fabric version to be used, or Java version.
-    `Note - from version 2.0 and newer, the script has moved to a menu based system inside the program and settings can be changed directly while running.`
+    This txt file can be edited to change settings as wanted - for example changing the Forge or Fabric version to be used, or Java version.  
+
+    `Note - from version 2.0 and newer, the script has moved to a menu based system inside the program and settings can be changed directly while running.  You can still edit this file as described if you want to.`
 
 <p align="center">
   <img src="https://github.com/nanonestor/universalator/raw/images/fullserver3.JPG" />
