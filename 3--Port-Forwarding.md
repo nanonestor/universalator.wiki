@@ -1,9 +1,9 @@
-    To allow clients from outside your current home router network to connect to your server -  you must set up port forwarding.  
+* To allow clients from outside your current home router network to connect to your server - you must set up port forwarding.  
 
-    As the name sounds - port forwarding means setting up your network router to forward the port connection a server is set to use
-    (from your computer through the network router).
+As the name sounds - port forwarding means setting up your network router to forward the port connection a server is set to use
+(from your computer through the network router).
 
-* Below are options to set up port forwarding.
+Below are options to set up port forwarding.
 
 ***
 
