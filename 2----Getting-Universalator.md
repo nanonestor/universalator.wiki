@@ -11,6 +11,8 @@ Button downloads latest version inside a ZIP file.
 
 * **Windows versions 10 and newer is required** (currently).
 
+***
+
 # Setup
 
 > Basically there is no setup required!  
