@@ -7,13 +7,25 @@
 
 ***
 
-1. **Use the UPnP port forwarding feature that the Universalator script can enable.**
+## UPnP
+
+1. <ins>**Use the UPnP port forwarding feature that the Universalator script can enable.**</ins>
 
     Using the in-program menu, you can check your network to see if you have a router with UPnP functions.
 
+![upnp found](https://github.com/nanonestor/universalator/raw/images/upnpfound.JPG)
+
+* The small program that the script uses to operate UPnP setup is not downloaded automatically.  To download the file simply navigate to the UPnP menu in the Universalator program and enter 'download' as prompted _**after reading the initial menu text**_.  This allows people who don't wish to use the software to not have it placed on their computer at all.
+
+* If you do have a router with UPnP functions enabled - **you can use the UPnP menu in the Universalator script to turn it on**, automatically setting up forwarding using the port currently set.  The default the port used is 25565 - this is unless the setting is changed in the server.properties file.
+
+![upnp menu](https://github.com/nanonestor/universalator/raw/images/upnpmenu.JPG)
+
 ***
 
-2. **Access your network router's configuration settings and enter a port forwarding entry/rule.**
+## Manual router setup
+
+2. <ins>**Access your network router's configuration settings and enter a port forwarding entry/rule.**</ins>
 
     `Because different routers have different setup windows or use proprietary apps to configure - there is no specific guide with pictures that can be given how to log in or navigate the settings screen.`
 
