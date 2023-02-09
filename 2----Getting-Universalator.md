@@ -9,26 +9,22 @@ Button downloads latest version inside a ZIP file.
 
 # System requirements
 
+***
+
 * **Windows versions 10 and newer is required** (currently).
 
 ***
 
 # Setup
 
-> Basically there is no setup required!  
+> Basically there is **no setup required**!  
 >  
 > As described below the only additional software needed is automatically obtained by the scipt.
-
-***
 
 `7-zip (automatic)`
 
 * A special command line version of the **ZIP program 7-zip** is used to operate some functions of the Universalator script.  
 It's automatically downloaded by the script and operates as a standalone file. (It's stored in the \java folder which gets created.)
-
-
-
-***
 
 `Java (automatic)`
 
@@ -44,4 +40,4 @@ It's automatically downloaded by the script and operates as a standalone file. (
 
 * Click the green button labeled **(<> Code)**, then click **'Download ZIP'**.
 
-* Unzip the contents and inside is the Universalator BAT file!  There is no installation of this file - it is a standalone script file which can be copied and pasted into any server files folder you would like to use.
+* Unzip the contents and inside is the Universalator BAT file!  There is no installation of this file - it is a standalone script file which can be copied and pasted into any server files folder you would like to use.  
