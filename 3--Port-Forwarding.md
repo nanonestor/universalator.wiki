@@ -7,7 +7,7 @@
 
 ***
 
-## UPnP
+## Option 1 - UPnP
 
 1. <ins>**Use the UPnP port forwarding feature that the Universalator script can enable.**</ins>
 
@@ -23,7 +23,7 @@
 
 ***
 
-## Manual router setup
+## Option 2 - Manual router setup
 
 2. <ins>**Access your network router's configuration settings and enter a port forwarding entry/rule.**</ins>
 
