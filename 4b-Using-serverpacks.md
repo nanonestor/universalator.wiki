@@ -8,3 +8,7 @@ It's easy to use the Universalator.bat script to launch server packs published b
 
 * Read the setup questions/prompts and enter the same values that the modpack uses:  
     Modloader type (Forge or Fabric), Modloader version number, Minecraft version.
+
+***
+
+![Folder](https://github.com/nanonestor/universalator/raw/images/fancyserver1.JPG)
