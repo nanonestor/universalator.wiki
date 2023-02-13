@@ -22,16 +22,18 @@
 
 ***
 
-* 3- Run the **Universalator.bat** file.  Follow the questions / prompts the script asks for setup.
+* 3- Run the **Universalator.bat** file.  
 
-If no settings are yet entered - enter 'S' in the main menu and enter the required settings for your server mods to be run with.  
+-- Follow the questions / prompts the script asks for setup.
+
+-- If no settings are yet entered - **enter 'S'** in the main menu and enter the required settings for your server mods to be run with.  
 There is also the UPnP menu if you are choosing to set up automatic port forwarding using UPnP.
 
-After any settings are entered - Java and RAM/memory settings can be altered individually,  or you can choose full setup 'S' once again to run through and re-enter all settings once again.
+> After any settings are entered - **J-(Java)** and **R-(RAM/memory)** settings can be altered individually,  or you can choose full **setup 'S'** once again to run through and re-enter all settings once again.
+
+,-- Once you are satisfied with your settings - you can **enter 'L'** to launch the server with the settings chosen.  Any server or java files detected as not present yet will downloaded and installed.
 
 ![Welcome screen](https://github.com/nanonestor/universalator/raw/images/menunew.JPG)
-
-Once you are satisfied with your settings - you can enter 'L' to launch the server with the settings chosen.  Any server or java files detected as not present yet will downloaded and installed.
 
 **If error messages shown see the <ins>[Troubleshooting Section](https://github.com/nanonestor/universalator/wiki/4-Troubleshooting)</ins> of this wiki.**  
 **If error messages shown see the <ins>[Troubleshooting Section](https://github.com/nanonestor/universalator/wiki/4-Troubleshooting)</ins> of this wiki.**    
