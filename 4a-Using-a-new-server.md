@@ -27,9 +27,10 @@
 -- Follow the questions / prompts the script asks for setup.
 
 -- If no settings are yet entered - **enter 'S'** in the main menu and enter the required settings for your server mods to be run with.  
-There is also the UPnP menu if you are choosing to set up automatic port forwarding using UPnP.
 
 > After any settings are entered - **J-(Java)** and **R-(RAM/memory)** settings can be altered individually,  or you can choose full **setup 'S'** once again to run through and re-enter all settings once again.
+
+-- Once settings are made you are ready to **'L'-Launch**.  Before you launch you may choose to enter the UPnP if you want to set up port forwarding using UPnP in the menu **UPNP** - _**INSTEAD**_ of having set up port forwarding in your router the manual/regular way.
 
 ,-- Once you are satisfied with your settings - you can **enter 'L'** to launch the server with the settings chosen.  Any server or java files detected as not present yet will downloaded and installed.
 
