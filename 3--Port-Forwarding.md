@@ -33,7 +33,7 @@ Below are options to set up port forwarding.
 
 - The IP to be entered as forwarded in the router settings is the host computer's **LOCAL IPv4 address**.  To find it open a Command prompt (CMD) and enter `ipconfig`.  Note - again - use LOCAL IP address shown in ipconfig.  DO NOT USE PUBLIC IP - because it won't work.
 
-- Select forwarding for `TCP`.
+- Select forwarding for `TCP` or `TCP & UDP`  
 
 -If you believe you've entered everything correctly go to the website [http://www.canyouseeme.org](https://www.canyouseeme.org/), enter the port you have just forwarded in the port box on the website, and click 'check port'.  
 
