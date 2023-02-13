@@ -30,7 +30,7 @@
 
 > After any settings are entered - **J-(Java)** and **R-(RAM/memory)** settings can be altered individually,  or you can choose full **setup 'S'** once again to run through and re-enter all settings once again.
 
--- Once settings are made you are ready to **'L'-Launch**.  Before you launch you may choose to enter the UPnP if you want to set up port forwarding using UPnP in the menu **UPNP** - _**INSTEAD**_ of having set up port forwarding in your router the manual/regular way.
+-- Once settings are made you are ready to **'L'-Launch**.  Before you launch you may choose to enter the UPnP menu - **'UPNP'** - if you want to set up port forwarding using UPnP **INSTEAD**_ of having set up port forwarding in your router the manual/regular way.
 
 ,-- Once you are satisfied with your settings - you can **enter 'L'** to launch the server with the settings chosen.  Any server or java files detected as not present yet will downloaded and installed.
 
