@@ -7,7 +7,7 @@
 
 * 2- Place the `Universalator.bat` script file and server folders/files in this folder.  
 
-**Required files (minimum)** (above) - a 'mods' folder (with mod files inside) and a copy of the _Universalator_ BAT script file.
+**Required files (minimum)** - a 'mods' folder (with mod files inside) and a copy of the _Universalator_ BAT script file.
 
 <p align="center">
   <img src="https://github.com/nanonestor/universalator/raw/images/basicserver1.JPG">
