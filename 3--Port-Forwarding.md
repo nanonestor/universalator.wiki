@@ -31,7 +31,7 @@ Below are options to set up port forwarding.
 
 - The **default** Minecraft **port** is **25565**.  Enter this unless you are setting up a custom port in the server.properties file.
 
-- The IP to be entered as forwarded in the router settings is the host computer's **local IPv4 address**.  To find it open a Command prompt (CMD) and enter `ipconfig`.  
+- The IP to be entered as forwarded in the router settings is the host computer's **LOCAL IPv4 address**.  To find it open a Command prompt (CMD) and enter `ipconfig`.  Note - again - use LOCAL IP address shown in ipconfig.  DO NOT USE PUBLIC IP - because it won't work.
 
 - Select forwarding for `TCP`.
 
