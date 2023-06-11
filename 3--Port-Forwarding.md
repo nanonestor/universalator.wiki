@@ -25,7 +25,11 @@ Below are options to set up port forwarding.
 
 ***
 
-<ins>**[Note - The IP which users _outside_ the network will use to connect to the server will depend on their location as described here.](https://github.com/nanonestor/universalator/wiki/3-Running-Server-Files#:~:text=The%20IP%20address%20to%20be%20used%20does%20depend%20on%20the%20location%20of%20the%20client%20wanting%20to%20connect%3A)**</ins>
+**[ Note - The IP which user clients connecting enter in the multiplayer screen, to contact the server, depends on their location. ]**
+
+* Same computer - instead of a number put the word localhost
+* Client computer on same home router network - LOCAL IP address (and port of server) of the server computer.
+* Client computer outside of home router network - PUBLIC IP address (and port of server) of the server computer.
 
 ***
 
