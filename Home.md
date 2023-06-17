@@ -15,6 +15,13 @@ The **Universalator** is a file (BAT script) which can be used to **install** an
 
 ***
 
+[![Download Latest Version](https://github.com/nanonestor/universalator/blob/images/download-button3.png?raw=true)](https://github.com/nanonestor/universalator/archive/refs/heads/latest.zip)
+
+Button downloads latest version inside a ZIP file.  
+[(Go to Latest version code on Github)](https://github.com/nanonestor/universalator/tree/latest)
+
+***
+
 ## Functions the Universalator can perform:
 
 * <ins>**Installs** server files</ins> - for virtually all Forge and Fabric versions!
@@ -41,13 +48,6 @@ _(Optional)_
 ***
 
  **For instructions of use and other items, please navigate to various Wiki pages on the right hand menu!**
-
-***
-
-[![Download Latest Version](https://github.com/nanonestor/universalator/blob/images/download-button3.png?raw=true)](https://github.com/nanonestor/universalator/archive/refs/heads/latest.zip)
-
-Button downloads latest version inside a ZIP file.  
-[(Go to Latest version code on Github)](https://github.com/nanonestor/universalator/tree/latest)  
 
 ***
 
