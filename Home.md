@@ -22,6 +22,12 @@ Button downloads latest version inside a ZIP file.
 
 ***
 
+<p align="left">
+  <img src="https://github.com/nanonestor/universalator/raw/images/fancyserver1.JPG" />
+</p>
+
+***
+
 ## Functions the Universalator can perform:
 
 * <ins>**Installs** server files</ins> - for virtually all Forge and Fabric versions!
