@@ -15,6 +15,8 @@ The **Universalator** is a file (BAT script) which can be used to **install** an
 
 ***
 
+Latest version - 2.9
+
 [![Download Latest Version](https://github.com/nanonestor/universalator/blob/images/download-button3.png?raw=true)](https://github.com/nanonestor/universalator/archive/refs/heads/latest.zip)
 
 Button downloads latest version inside a ZIP file.  
