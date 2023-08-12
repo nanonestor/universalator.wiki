@@ -17,7 +17,9 @@ The **Universalator** is a file (BAT script) which can be used to **install** an
 
 **Latest version - 2.11**
 
-_**- Vanilla Server support added!**_
+_**- VANILLA Minecraft Servers added!**_
+
+_**- Modloaders now supported- Forge / Neoforge / Fabric / Quilt / Vanilla**_
 
 [![Download Latest Version](https://github.com/nanonestor/universalator/blob/images/download-button3.png?raw=true)](https://github.com/nanonestor/universalator/archive/refs/heads/latest.zip)
 
