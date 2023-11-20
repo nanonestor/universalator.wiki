@@ -15,7 +15,7 @@ The **Universalator** is a file (BAT script) which can be used to **install** an
 
 ***
 
-**Latest version - 2.14**
+**Latest version - 2.15**
 
 _**- Modloaders now supported- Forge / Neoforge / Fabric / Quilt / Vanilla**_
 
