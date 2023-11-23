@@ -34,7 +34,7 @@ Button downloads latest version inside a ZIP file.
 
 ## Functions the Universalator can perform:
 
-* <ins>**Installs** server files</ins> - for virtually all Forge and Fabric versions!
+* <ins>**Installs** server files</ins> - for any published version of Forge / Neoforge / Fabric / Quilt / Vanilla!
 
 * <ins>**Launches** server files.  Can be used to run any server pack!
 
