@@ -40,12 +40,9 @@ Button downloads latest version inside a ZIP file.
 
 * <ins>**Java automatically used**</ins> from [Adoptium](https://adoptium.net/) - a free and open source publisher of Java.  
 
-* <ins>**Supports Port Forwarding using UPnP**</ins> - If network router being used has support for UPnP, port forwarding can be handled by this rather than manual setup in router settings!  
+* <ins>**Scans mod files** (optional) </ins> for mods which are **required client side only** - can then move these out which _might_ prevent server from launching successfully.  
 
-* <ins>**Scans mod files** (optional)</ins> for mods which are **required client side only** - can then move these out which _might_ prevent server from launching successfully.  
-_(Optional)_  
-
-
+* <ins>**Supports Port Forwarding using UPnP** (optional) </ins> - If network router being used has support for UPnP, port forwarding can be handled by this rather than manual setup in router settings!  
 
 * <ins>**Detects problems** with:
         * Operating system setup
