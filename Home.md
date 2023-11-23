@@ -44,7 +44,7 @@ Button downloads latest version inside a ZIP file.
 
 * <ins>**Supports Port Forwarding using UPnP** (optional) </ins> - If network router being used has support for UPnP, port forwarding can be handled by this rather than manual setup in router settings!  
 
-* <ins>**Detects problems** with:
+* <ins> **Detects problems** with:
         * Operating system setup
         * Folder location issues
         * Various server file settings - such as bad settings in server.properties
