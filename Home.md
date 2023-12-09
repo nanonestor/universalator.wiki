@@ -14,6 +14,7 @@ The **Universalator** is a file (BAT script) which can be used to **install** an
     The script is written in Batch (BAT) and is contained in a single file.
 
 ***
+## Downloading
 
 **Latest version - 2.18**
 
@@ -26,13 +27,19 @@ Button downloads latest version inside a ZIP file.
 
 ***
 
+## Using  
+
+- Extract the BAT file from the downloaded ZIP file.  Copy the BAT file to the location of your server folder - **see example photo below**.  
+    (Do not have your server folder on Windows desktop or inside a Windows system folder - **see example photo below**. )
+- Run the BAT file now occupying the server folder - **see example photo below**.
+- Enter your settings. Once at main menu read main menu entry options.  
 <p align="left">
   <img src="https://github.com/nanonestor/universalator/raw/images/fancyserver1.JPG" />
 </p>
 
 ***
 
-## Functions the Universalator can perform:
+### Functions the Universalator can perform:  
 
 * <ins>**Installs** server files</ins> - for any published version of Forge / Neoforge / Fabric / Quilt / Vanilla!
 
