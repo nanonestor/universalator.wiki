@@ -19,9 +19,9 @@ You see the message in the image below:
 
 This message means the script detected that basic command functions for your Windows CMD are not functioning correctly.  Either Windows is not configured correctly or some program has broken it's function.  
 
-**Two repair solutions are recommended:**
+### <ins>**Two repair solutions are recommended:**</ins>
 
-* Use Windows System File Checker tool (SFC) <ins>[as described here by Microsoft.](https://support.microsoft.com/en-us/topic/use-the-system-file-checker-tool-to-repair-missing-or-corrupted-system-files-79aa86cb-ca52-166a-92a3-966e85d4094e)</ins>  
+ 1. <ins>**Use Windows System File Checker tool**</ins> (SFC) [as described here by Microsoft.](https://support.microsoft.com/en-us/topic/use-the-system-file-checker-tool-to-repair-missing-or-corrupted-system-files-79aa86cb-ca52-166a-92a3-966e85d4094e) 
 
     - Open a Windows **command prompt** (press the Windows key or click Windows search, and then search '**cmd**'.  
     - Click the option to '**run as administrator**' _OR_ right click the option and click 'run as administrator'.  
@@ -34,14 +34,23 @@ This message means the script detected that basic command functions for your Win
     - It's recommended to **restart your computer** to let any system updates / changes take effect.
     - Try running the `Universalator.bat` file again.
 
-* Manually add the Windows commands location to your system PATH environmental variable.  
+2. <ins>**Manually add the Windows commands location to your system PATH environmental variable.**</ins>  
     [As described here](https://www.minitool.com/data-recovery/fix-command-prompt-not-working.html#:~:text=Free%20Download-,Fix%203.%20Modify%20PATH%20Environment%20Variables%20Settings,-Some%20people%20have)
 
-    - Windows search the word 'environ' and click on '**Edit the system environment variables**'.
-    - In this window click  the '**Envornment variables**' button.
-    - Click/select the variable named **Path** (or PATH) and then click the **Edit** button below.
-    - Click the **new** button and enter the location:
-`C:\Windows\SysWow64\`  
+    - Windows search the word 'environ' and select the item found named **Edit the system environment variables**.
+    - Once at this window click the **Envornment variables** button.
+    - In the box named **System Variables** select the entry named *(exactly)* **Path** (or PATH) and then click the **Edit** button below.
+    - Look at the following list of folder locations (below).  All of them *should be* items inside System **Path**.  
+      If any of them are not present as entries: Click the **new** button and add, one at a time, each of the missing entries.  
+
+      *(You can highlight and copy/paste the text lines below if you want)*. 
+
+        ```
+        C:\Windows\SysWOW64
+        C:\Windows\System32
+        C:\Windows\System32\Wbem
+        C:\Windows\System32\WindowsPowerShell\v1.0\
+        ``` 
     - Click 'OK' on the windows for this 'edit' window, 'OK' for the 'Environment Variables' window, and 'OK' for the 'System Properties' window.  You must click OK on all 3 of these windows or else changes will not apply!
     - Restart your computer.
     - Try running the `Universalator.bat` file again.
