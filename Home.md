@@ -11,7 +11,7 @@ The **Universalator** is a file (BAT script) which can be used to **install** an
 * Include it in server packs to be published for others - as a server files install/launch solution!
 
     Current versions support use with Windows 10 and newer.  
-    The script is written in Batch (BAT) and is contained in a single file.
+    The script is written in Batch / CMD code and is contained in a single file.
 
 ***
 ## Downloading
