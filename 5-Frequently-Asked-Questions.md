@@ -63,9 +63,3 @@
 * <ins>**I thought BAT Script files are only a few lines of code - this has more than 2000!**</ins>
 
     * It's perfectly acceptable that a script has this many lines.  Keep in mind of all of the features that the 'program' has.  Go ahead and view the code in the project 'code' section.  Also note that a large portion of the file is dedicated to documentation comments and the user interface printed to screen.
-
-***
-
-* <ins>**Will other modloader support be added such as Quilt?**</ins>
-
-    * Quilt is still currently self-described as being in beta state.  If it becomes more of a release state (or any other modloader) - support will be considered and likely added.
