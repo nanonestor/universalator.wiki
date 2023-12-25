@@ -7,7 +7,7 @@
 
 * 2- Files required 
     - Place a copy of the `Universalator.bat` script file and server folders/files in this folder. 
-    - Copy any folders you would like to use with the server from the modded Minecraft profile the server will be used with, **or** copy in the files from a modpack server pack ZIP file if available.
+    - Copy to this folder:  any folders you would like to use with the server from the modded Minecraft profile the server will be used with, **or** copy in the files from a modpack server pack ZIP file if available.
 
 **Required files (minimum)** - a 'mods' folder (with mod files inside) and a copy of the _Universalator_ BAT script file.
 
