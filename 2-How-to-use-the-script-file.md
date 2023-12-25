@@ -37,7 +37,7 @@
 
         - You may enter **L** to launch, **or** choose another menu entry option. 
 
-        - Note that for others to connect to the server, you must have a method of port forwarding set up.
+        - **Note** that for others to connect to the server, you must have a method of port forwarding set up.
 
 ![Welcome screen](https://github.com/nanonestor/universalator/raw/images/menunew.JPG)
 
