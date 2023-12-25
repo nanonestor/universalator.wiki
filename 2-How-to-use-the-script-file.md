@@ -24,15 +24,13 @@
 
 * 3- Run the **Universalator.bat** file.  
 
--- Follow the questions / prompts the script asks for setup.
+    - Follow the questions / prompts the script asks for setup. 
 
--- If no settings are yet entered - **enter 'S'** in the main menu and enter the required settings for your server mods to be run with.  
+    - Once settings are finished you will be at the **main menu**. 
 
-> After any settings are entered - **J-(Java)** and **R-(RAM/memory)** settings can be altered individually,  or you can choose full **setup 'S'** once again to run through and re-enter all settings once again.
+        - You may enter **L** to launch, **or** choose another menu entry option. 
 
--- Once settings are made you are ready to **'L'-Launch**.  Before you launch you may choose to enter the UPnP menu - **'UPNP'** - if you want to set up port forwarding using UPnP _**INSTEAD of**_ having set up port forwarding in your router the manual/regular way.  If you _**DO ALREADY**_ have your port set up to be forwarded in your network router then using UPnP setup / activation is not necessary.
-
-,-- Once you are satisfied with your settings - you can **enter 'L'** to launch the server with the settings chosen.  Any server or java files detected as not present yet will downloaded and installed.
+        - Note that for others to connect to the server, you must have a method of port forwarding set up.
 
 ![Welcome screen](https://github.com/nanonestor/universalator/raw/images/menunew.JPG)
 
