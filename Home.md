@@ -45,7 +45,7 @@ _**- Modloaders now supported- Forge / Neoforge / Fabric / Quilt / Vanilla**_
 
 ***
 
-### Functions the Universalator can perform:  
+# Functions the Universalator can perform:  
 
 * <ins>**Installs** server files</ins> - for any published version of Forge / Neoforge / Fabric / Quilt / Vanilla!
 
