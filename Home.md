@@ -1,6 +1,6 @@
 # Universalator - A modded Minecraft Server installer/launcher script file
 
-The **Universalator** is a file (BAT script) which can be used to **install** and **launch** modded Minecraft server files on PCs.  
+The **Universalator** is a script file which can be used to **install** and **launch** modded Minecraft server files on PCs.  
 
 ![Example Settings](https://github.com/nanonestor/universalator/raw/images/univ-menu3.png)
 
@@ -14,16 +14,16 @@ The **Universalator** is a file (BAT script) which can be used to **install** an
     The script is written in Batch / CMD code and is contained in a single file.
 
 ***
-## Downloading
-
-**Latest version - 2.27**
 
 _**- Modloaders now supported- Forge / Neoforge / Fabric / Quilt / Vanilla**_
 
-[![Download Latest Version](https://github.com/nanonestor/universalator/blob/images/download-button3.png?raw=true)](https://github.com/nanonestor/universalator/archive/refs/heads/latest.zip)
+## Downloading
 
-Button downloads latest version inside a ZIP file.  
-[(Go to Latest version code on Github)](https://github.com/nanonestor/universalator/tree/latest)
+**Windows - Latest version - 2.27**
+
+
+
+[![Download Latest Version](https://github.com/nanonestor/universalator/blob/images/dl-win.png?raw=true)](https://github.com/nanonestor/universalator/archive/refs/heads/latest.zip)  [(Go to Latest version code on Github)](https://github.com/nanonestor/universalator/tree/latest)
 
 ***
 
