@@ -15,3 +15,6 @@
 ## Notes
 
 - The script does not require a graphical desktop environment and can be run from CLI environments - it prints text to terminal, not graphics!
+- User must still:
+    - Set OS firewall to allow the port to be used (default 25565) through.
+    - Set port forwarding rule to allow traffic through network router - ( TCP protocol / port number / host computer or VM local IPv4 )
