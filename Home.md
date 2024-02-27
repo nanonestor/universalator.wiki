@@ -10,9 +10,6 @@ The **Universalator** is a script file which can be used to **install** and **la
 
 * Include it in server packs to be published for others - as a server files install/launch solution!
 
-    Current versions support use with Windows 10 and newer.  
-    The script is written in Batch / CMD code and is contained in a single file.
-
 ***
 
 _**- Modloaders now supported- Forge / Neoforge / Fabric / Quilt / Vanilla**_
