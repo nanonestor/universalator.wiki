@@ -26,15 +26,22 @@ _**- Modloaders now supported- Forge / Neoforge / Fabric / Quilt / Vanilla**_
 
 ***
 
-## Using  
+## Using ( Windows )
 
 - Extract the BAT file from the downloaded ZIP file.  Copy the BAT file to the location of your server folder - **see example photo below**.  
     (Do not have your server folder on Windows desktop or inside a Windows system folder - **see example photo below**. )
 - Run the BAT file now occupying the server folder - **see example photo below**.
 - Enter your settings. Once at main menu read main menu entry options.  
+- [(More Windows instructions)](https://github.com/nanonestor/universalator/wiki/2-Using-%E2%80%90-Windows)  
 <p align="left">
   <img src="https://github.com/nanonestor/universalator/raw/images/fancyserver1.JPG" />
 </p>
+
+***
+
+## Using ( Linux / MacOS )
+
+   - ### [Linux / MacOS instructions](https://github.com/nanonestor/universalator/wiki/3-Using-%E2%80%90-Linux---MacOS)
 
 ***
 
