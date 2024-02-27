@@ -11,7 +11,3 @@
     - On first running, enter information prompted for server settings (they can be changed later).
     - Use main menu to manage settings and then launch server!  Modloader and Java files will be downloaded and installed automatically.
 ***
-
-
-
-***
