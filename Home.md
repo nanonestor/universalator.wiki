@@ -41,7 +41,7 @@ _**- Modloaders now supported- Forge / Neoforge / Fabric / Quilt / Vanilla**_
 
 ## Using ( Linux / MacOS )
 
-   - ### [Linux / MacOS instructions](https://github.com/nanonestor/universalator/wiki/3-Using-%E2%80%90-Linux-%26-MacOS/_edit)
+   - ### [Linux / MacOS instructions](https://github.com/nanonestor/universalator/wiki/3-Using-%E2%80%90-Linux-&-MacOS)
 
 ***
 
