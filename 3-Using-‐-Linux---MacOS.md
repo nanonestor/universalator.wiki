@@ -12,6 +12,10 @@
     - Use main menu to manage settings and then launch server!  Modloader and Java files will be downloaded and installed automatically.
 ***
 
+![Example Settings](https://github.com/nanonestor/universalator/raw/images/univ-linux2.png)
+
+***
+
 ## Notes
 
 - The script does not require a graphical desktop environment and can be run from CLI environments - it prints text to terminal, not graphics!
