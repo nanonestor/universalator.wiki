@@ -6,8 +6,8 @@
 - From terminal set to the server folder as working directory > Run the script file **using bash** like so (giving it permissions first):
 
     ```user@name:~/stuff/my-mcserver$ chmod +x Universalator-linux-<version>.sh
-       user@name:~/stuff/my-mcserver$ bash Universalator-linux-<version>.sh```
-
+       user@name:~/stuff/my-mcserver$ bash Universalator-linux-<version>.sh```  
+ 
     - Install any missing dependency programs if prompted for.
     - On first running, enter information prompted for server settings (they can be changed later).
     - Use main menu to manage settings and then launch server!  Modloader and Java files will be downloaded and installed automatically.
