@@ -6,8 +6,8 @@
 - From terminal set to the server folder as working directory > Run the script file **using bash**  
     - Use the chmod command to give the .sh script file permissions first (+x for execute, others as wanted)  
 
-`user@name:~/stuff/my-mcserver$ **chmod +x Universalator-linux-<version>.sh**`  
-`user@name:~/stuff/my-mcserver$ **bash Universalator-linux-<version>.sh**`  
+`user@name:~/stuff/my-mcserver$ chmod +x Universalator-linux-<version>.sh`  
+`user@name:~/stuff/my-mcserver$ bash Universalator-linux-<version>.sh`  
 
 ***
  
