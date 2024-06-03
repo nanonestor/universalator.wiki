@@ -3,7 +3,8 @@
 - If server folder does not yet exist, create a new one and place within it files from server pack or desired files / folder ('mods', 'configs', etc.).
 - Download the Universalator zip file, then extract the *.sh extension script file from it.
 - Place a copy of the *.sh script file into the server folder.
-- From terminal set to the server folder as working directory > Run the script file **using bash** like so (giving it permissions first):
+- From terminal set to the server folder as working directory > Run the script file **using bash**  
+    - Use the chmod command to give the .sh script file permissions first (+x for execute, others as wanted)  
 
 `user@name:~/stuff/my-mcserver$ chmod +x Universalator-linux-<version>.sh`  
 `user@name:~/stuff/my-mcserver$ bash Universalator-linux-<version>.sh `  
