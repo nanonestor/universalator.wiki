@@ -21,7 +21,7 @@ This message means the script detected that basic command functions for your Win
 
 ### <ins>**Two repair solutions are recommended:**</ins>
 
- 1. <ins>**Use Windows System File Checker tool**</ins> (SFC) [as described here by Microsoft.](https://support.microsoft.com/en-us/topic/use-the-system-file-checker-tool-to-repair-missing-or-corrupted-system-files-79aa86cb-ca52-166a-92a3-966e85d4094e) 
+ 1. <ins>**Use Windows System File Checker tool**</ins> (SFC) [as described here by Microsoft.](https://support.microsoft.com/en-us/windows/using-system-file-checker-in-windows-365e0031-36b1-6031-f804-8fd86e0ef4ca) 
 
     - Open a Windows **command prompt** (press the Windows key or click Windows search, and then search '**cmd**'.  
     - Click the option to '**run as administrator**' _OR_ right click the option and click 'run as administrator'.  
