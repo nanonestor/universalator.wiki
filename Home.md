@@ -20,7 +20,7 @@ _**- Modloaders now supported- Forge / Neoforge / Fabric / Quilt / Vanilla**_
 
 [![Download Latest Version](https://github.com/nanonestor/universalator/blob/images/dl-win.jpg?raw=true)](https://github.com/nanonestor/universalator/archive/refs/heads/latest.zip)  [(Go to Latest version code on Github)](https://github.com/nanonestor/universalator/tree/latest)
 
-**Linux & MacOS - Latest version - 2.3**
+**Linux & MacOS - Latest version - 2.4**
 
 [![Download Latest Version](https://github.com/nanonestor/universalator/blob/images/dl-linux.jpg?raw=true)](https://github.com/nanonestor/universalator/archive/refs/heads/latest-linux.zip)  [![Download Latest Version](https://github.com/nanonestor/universalator/blob/images/dl-macos.jpg?raw=true)](https://github.com/nanonestor/universalator/archive/refs/heads/latest-linux.zip) [(Go to Latest version code on Github)](https://github.com/nanonestor/universalator/tree/latest-linux)
 
