@@ -16,7 +16,7 @@ _**- Modloaders now supported- Forge / Neoforge / Fabric / Quilt / Vanilla**_
 
 ## Downloading
 
-**Windows - Latest version - 2.35**
+**Windows - Latest version - 2.36**
 
 [![Download Latest Version](https://github.com/nanonestor/universalator/blob/images/dl-win.jpg?raw=true)](https://github.com/nanonestor/universalator/archive/refs/heads/latest.zip)  [(Go to Latest version code on Github)](https://github.com/nanonestor/universalator/tree/latest)
 
