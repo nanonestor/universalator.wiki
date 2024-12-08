@@ -19,8 +19,8 @@ _**- Modloaders now supported- Forge / Neoforge / Fabric / Quilt / Vanilla**_
 **Windows - Latest version - 2.36**
 
 [![Download Latest Version](https://github.com/nanonestor/universalator/blob/images/dl-win.jpg?raw=true)](https://github.com/nanonestor/universalator/archive/refs/heads/latest.zip)  
-[(Go to Latest version code on Github)](https://github.com/nanonestor/universalator/blob/latest/Universalator-2.36.bat)  
-[(**Direct download** - Right click and 'save link as' to direct download script to folder of your choosing)](https://github.com/nanonestor/universalator/latest/Universalator-2.36.bat)  
+[(Go to Latest version code on Github)](https://raw.githubusercontent.com/nanonestor/universalator/latest/files/Universalator-2.36.bat)  
+[(**Direct download** - Right click and 'save link as' to direct download script to folder of your choosing)](https://raw.githubusercontent.com/nanonestor/universalator/latest/files/Universalator-2.36.bat)  
 
 **Linux & MacOS - Latest version - 2.4**
 
