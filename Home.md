@@ -60,7 +60,7 @@ Support can be found at the Discord home for the project:
 
 - **YOU DO NOT HAVE TO DO THIS NORMALLY - only if using special UDP port forwarding with the UPNP feature.  Usually for voice chat mods.**
 
-- If you are using the option to **port forward using UDP** - you should set a firewall rule to your windows to allow that.
+- If you are using the option to **port forward using UDP** - you should set a firewall rule to your windows to allow that.  
 One way to manage firewall rules with Windows is shown below: 
 
 ***
