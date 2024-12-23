@@ -85,16 +85,13 @@ New-NetFirewallRule -DisplayName "Myname" -Direction Inbound -Protocol TCP -Loca
 ***
 
 ### Removing firewall rules:  
-**Be careful doing this - do not enter `Remove-NetFirewallRule` with nothing after - that will remove all firewall rules!**
+**Be careful doing this - do not enter `Remove-NetFirewallRule` with nothing after - that will remove all firewall rules!**  
 
-This method removes all firewall rules with the name "Myname"
+This method removes all firewall rules with the name "Myname"  
+
+If you have forgotten the exact name of your rule(s) - see getting '**Information**' below.  
 ```
 Remove-NetFirewallRule -DisplayName "Myname"
-```
-This method removes all firewall rules using the 24454 port number
-
-```
-Remove-NetFirewallRule -LocalPort "24454"
 ```
 
 ***
