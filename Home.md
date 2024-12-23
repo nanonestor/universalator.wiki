@@ -28,6 +28,64 @@ _**- Modloaders now supported- Forge / Neoforge / Fabric / Quilt / Vanilla**_
 [![Download Latest Version](https://github.com/nanonestor/universalator/blob/images/dl-linux.jpg?raw=true)](https://github.com/nanonestor/universalator/archive/refs/heads/latest-linux.zip)  [![Download Latest Version](https://github.com/nanonestor/universalator/blob/images/dl-macos.jpg?raw=true)](https://github.com/nanonestor/universalator/archive/refs/heads/latest-linux.zip)  
 [(Go to Latest version code on Github)](https://github.com/nanonestor/universalator/tree/latest-linux)
 
+***  
+## Networking  
+
+- **YOU DO NOT HAVE TO DO THIS NORMALLY - only if using special UDP port forwarding with the UPNP feature.  Usually for voice chat mods.**
+
+- If you are using the option to **port forward using UDP** - you should set a firewall rule to your windows to allow that.
+One way which you can do that is this:  
+
+***
+
+### Adding firewall rules:  
+
+- Open a windows 'powershell' window in admininstrator mode (you an windows search to find)  
+- Enter the following format of line to add a firewall rule to your OS  
+
+You can change the Displayname and Port number to what you wish to use.  
+
+``` 
+New-NetFirewallRule -DisplayName "Myname" -Direction Inbound -Protocol UDP -LocalPort 24454 -Action Allow 
+```  
+
+You could also add new TCP firewall rules for the TCP Protocol.  
+
+``` 
+New-NetFirewallRule -DisplayName "Myname" -Direction Inbound -Protocol TCP -LocalPort 25565 -Action Allow 
+```  
+
+***
+
+### Removing firewall rules:  
+**Be careful doing this - do not enter `Remove-NetFirewallRule` with nothing after - that will remove all firewall rules!**
+
+This method removes all firewall rules with the name "Myname"
+```
+Remove-NetFirewallRule -DisplayName "Myname"
+```
+This method removes all firewall rules using the 24454 port number
+
+```
+Remove-NetFirewallRule -LocalPort "24454"
+```
+
+***
+
+### Information for firewall rules:
+
+This method displays all information for all firewall rules using port 24454
+
+```
+(Get-NetFirewallPortFilter | Where-Object { $_.LocalPort -eq 24454 } | Get-NetFirewallRule)
+```
+
+This method displays only the DisplayNames of any firewall rules using port 24454
+
+```
+(Get-NetFirewallPortFilter | Where-Object { $_.LocalPort -eq 24454 } | Get-NetFirewallRule).DisplayName
+```
+
 ***
 
 Support can be found at the Discord home for the project:
