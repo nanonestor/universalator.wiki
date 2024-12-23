@@ -28,7 +28,34 @@ _**- Modloaders now supported- Forge / Neoforge / Fabric / Quilt / Vanilla**_
 [![Download Latest Version](https://github.com/nanonestor/universalator/blob/images/dl-linux.jpg?raw=true)](https://github.com/nanonestor/universalator/archive/refs/heads/latest-linux.zip)  [![Download Latest Version](https://github.com/nanonestor/universalator/blob/images/dl-macos.jpg?raw=true)](https://github.com/nanonestor/universalator/archive/refs/heads/latest-linux.zip)  
 [(Go to Latest version code on Github)](https://github.com/nanonestor/universalator/tree/latest-linux)
 
-***  
+***
+
+Support can be found at the Discord home for the project:
+
+[![Download Latest Version](https://github.com/nanonestor/universalator/raw/images/discord-logo.jpg)](https://discord.gg/SZqE9qxh3E)
+
+***
+
+## Using ( Windows )
+
+- Extract the BAT file from the downloaded ZIP file.  Copy the BAT file to the location of your server folder - **see example photo below**.  
+    (Do not have your server folder on Windows desktop or inside a Windows system folder - **see example photo below**. )
+- **IF** - you are going to use a UDP port for voice chat see the **NETWORKING** section below.
+- Run the BAT file now occupying the server folder - **see example photo below**.
+- Enter your settings. Once at main menu read main menu entry options.  
+- [(More Windows instructions)](https://github.com/nanonestor/universalator/wiki/2-Using-%E2%80%90-Windows)  
+<p align="left">
+  <img src="https://github.com/nanonestor/universalator/raw/images/fancyserver1.JPG" />
+</p>
+
+***
+
+## Using ( Linux / MacOS )
+
+   - ### [Linux / MacOS instructions](https://github.com/nanonestor/universalator/wiki/3-Using-%E2%80%90-Linux-&-MacOS)
+
+***
+
 ## Networking  
 
 - **YOU DO NOT HAVE TO DO THIS NORMALLY - only if using special UDP port forwarding with the UPNP feature.  Usually for voice chat mods.**
@@ -85,31 +112,6 @@ This method displays only the DisplayNames of any firewall rules using port 2445
 ```
 (Get-NetFirewallPortFilter | Where-Object { $_.LocalPort -eq 24454 } | Get-NetFirewallRule).DisplayName
 ```
-
-***
-
-Support can be found at the Discord home for the project:
-
-[![Download Latest Version](https://github.com/nanonestor/universalator/raw/images/discord-logo.jpg)](https://discord.gg/SZqE9qxh3E)
-
-***
-
-## Using ( Windows )
-
-- Extract the BAT file from the downloaded ZIP file.  Copy the BAT file to the location of your server folder - **see example photo below**.  
-    (Do not have your server folder on Windows desktop or inside a Windows system folder - **see example photo below**. )
-- Run the BAT file now occupying the server folder - **see example photo below**.
-- Enter your settings. Once at main menu read main menu entry options.  
-- [(More Windows instructions)](https://github.com/nanonestor/universalator/wiki/2-Using-%E2%80%90-Windows)  
-<p align="left">
-  <img src="https://github.com/nanonestor/universalator/raw/images/fancyserver1.JPG" />
-</p>
-
-***
-
-## Using ( Linux / MacOS )
-
-   - ### [Linux / MacOS instructions](https://github.com/nanonestor/universalator/wiki/3-Using-%E2%80%90-Linux-&-MacOS)
 
 ***
 
