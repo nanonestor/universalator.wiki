@@ -30,6 +30,12 @@ _**- Modloaders now supported- Forge / Neoforge / Fabric / Quilt / Vanilla**_
 
 ***
 
+Support can be found at the Discord home for the project:
+
+[![Download Latest Version](https://github.com/nanonestor/universalator/raw/images/discord-logo.jpg)](https://discord.gg/SZqE9qxh3E)
+
+***
+
 ## Using ( Windows )
 
 - Extract the BAT file from the downloaded ZIP file.  Copy the BAT file to the location of your server folder - **see example photo below**.  
