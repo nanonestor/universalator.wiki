@@ -67,7 +67,7 @@ One way to manage firewall rules with Windows is shown below:
 
 ### Adding firewall rules:  
 
-- **Open a windows 'powershell' window in admininstrator mode** (you an windows search to find)  
+- **Open a windows 'powershell' window in admininstrator mode** (you can windows search to find)  
 - Enter the following format of line to add a firewall rule to your OS  
 
 You can change the Displayname and Port number to what you wish to use.  
