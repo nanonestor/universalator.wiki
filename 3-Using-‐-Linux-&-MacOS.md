@@ -51,8 +51,6 @@ or this: `sudo dnf install xmlstarlet jq nslookup`
 
 ***
 
-***
-
 ### MacOS (OSX) - Example (Direct script download)
 
 - From Terminal in `server folder`:
@@ -64,7 +62,10 @@ or this: `sudo dnf install xmlstarlet jq nslookup`
 
 ***
 
-- Use main menu to manage settings and then launch server!  Modloader and Java files will be downloaded and installed automatically.
+- Use main menu to manage settings and then launch server!  
+  Modloader (Forge/Neoforge/Fabric) and Java files will be downloaded and installed automatically when launching.
+- From now on you may start the script again by doing simply:  
+  `bash Universalator-linux.sh`  
 
 ***
 
