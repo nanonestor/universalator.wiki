@@ -32,7 +32,7 @@ _**- Modloaders now supported- Forge / Neoforge / Fabric / Quilt / Vanilla**_
 
 Support can be found at the Discord home for the project:
 
-[![Download Latest Version](https://github.com/nanonestor/universalator/raw/images/discord-logo.jpg)](https://discord.gg/vncSgrsYy9)
+[![Download Latest Version](https://github.com/nanonestor/universalator/raw/images/discord-logo.jpg)](https://discord.gg/Gm8Yr8T7tz)
 
 ***
 
@@ -141,7 +141,7 @@ This method displays only the DisplayNames of any firewall rules using port 2445
 
 Support can be found at the Discord home for the project:
 
-[![Download Latest Version](https://github.com/nanonestor/universalator/raw/images/discord-logo.jpg)](https://discord.gg/vncSgrsYy9)
+[![Download Latest Version](https://github.com/nanonestor/universalator/raw/images/discord-logo.jpg)](https://discord.gg/Gm8Yr8T7tz)
 
 
 ***
