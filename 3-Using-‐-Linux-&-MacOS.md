@@ -1,18 +1,29 @@
 # Quick Summary - Linux / MacOS
 
-- If server folder does not yet exist, create a new one and place within it files from server pack or desired files / folder ('mods', 'configs', etc.).
-- Download the Universalator zip file, then extract the *.sh extension script file from it.
-- Place a copy of the *.sh script file into the server folder.
-- From terminal set to the server folder as working directory > Run the script file **using bash**  
-    - Use the chmod command to give the .sh script file permissions first (+x for execute, others as wanted)  
+1. Make a folder and place your folder of `mods` and any others like `config`, `defaultconfigs`, `scripts`  inside.  
+  **Or**, if using a server pack extract the `Zip` file for the server pack to the folder.  
+2. Download the Universalator zip file, then extract the *.sh extension script file from it.  
+  **Or use the direct download method as shown in specific Distro examples.**  
+3. Open a terminal window with prompt in the same folder  
+4. Run the script, first installing any required depedency packages (See Distro specific instructions below).
 
-`user@name:~/stuff/my-mcserver$ chmod +x Universalator-linux-<version>.sh`  
-`user@name:~/stuff/my-mcserver$ bash Universalator-linux-<version>.sh`  
+
+***
+
+### Ubuntu based Distro Example (Direct script download)
+
+- From Terminal in `server folder`:
+
+`curl -O https://raw.githubusercontent.com/nanonestor/universalator/latest-linux/Universalator-linux.sh`  
+`sudo apt update`  
+`sudo apt upgrade`  
+`sudo apt install xmlstarlet jq nslookup`  
+`chmod +x Universalator-linux.sh`  
+`bash Universalator-linux.sh`   
+
 
 ***
  
-- Install any missing dependency programs if prompted for.
-- On first running, enter information prompted for server settings (they can be changed later).
 - Use main menu to manage settings and then launch server!  Modloader and Java files will be downloaded and installed automatically.
 
 ***
