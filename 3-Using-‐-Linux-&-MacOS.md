@@ -10,7 +10,7 @@
 
 ***
 
-### Ubuntu based Distro Example (Direct script download)
+### Ubuntu based Distro (Linux) Example (Direct script download)
 
 - From Terminal in `server folder`:
 
