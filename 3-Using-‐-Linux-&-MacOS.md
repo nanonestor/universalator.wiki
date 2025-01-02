@@ -10,7 +10,7 @@
 
 ***
 
-### Ubuntu based Distro (Linux) Example (Direct script download)
+### Ubuntu Linux distro Example (Direct script download)
 
 - From Terminal in `server folder`:
 
@@ -23,7 +23,47 @@
 
 
 ***
- 
+
+### Arch Linux distro Example (Direct script download)
+
+- From Terminal in `server folder`:
+
+`curl -O https://raw.githubusercontent.com/nanonestor/universalator/latest-linux/Universalator-linux.sh`  
+`sudo pacman -Sy`  
+`sudo pacman -S xmlstarlet jq nslookup`  
+`chmod +x Universalator-linux.sh`  
+`bash Universalator-linux.sh`   
+
+
+***
+
+### Fedora Linux distro Example (Direct script download)
+
+- From Terminal in `server folder`:
+
+`curl -O https://raw.githubusercontent.com/nanonestor/universalator/latest-linux/Universalator-linux.sh`  
+`sudo yum update`  
+`sudo yum install xmlstarlet jq nslookup`  
+or this: `sudo dnf check-update`  
+or this: `sudo dnf install xmlstarlet jq nslookup`  
+`chmod +x Universalator-linux.sh`  
+`bash Universalator-linux.sh`  
+
+***
+
+***
+
+### MacOS (OSX) - Example (Direct script download)
+
+- From Terminal in `server folder`:
+
+`curl -O https://raw.githubusercontent.com/nanonestor/universalator/latest-linux/Universalator-linux.sh`   
+`brew install xmlstarlet jq nslookup`  
+`chmod +x Universalator-linux.sh`  
+`bash Universalator-linux.sh`  
+
+***
+
 - Use main menu to manage settings and then launch server!  Modloader and Java files will be downloaded and installed automatically.
 
 ***
