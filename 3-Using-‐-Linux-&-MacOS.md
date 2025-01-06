@@ -77,10 +77,12 @@ or this: `sudo dnf install xmlstarlet jq nslookup`
 ## Notes
 
 - The script does not require a graphical desktop environment and can be run from CLI environments - it prints text to terminal, not graphics!
-- User must still:
-    - Set OS firewall to allow the port to be used (default 25565) through.
-    - Set port forwarding rule to allow traffic through network router - ( TCP protocol / port number / host computer or VM local IPv4 )
+- User must still:  
+
+1. Set OS firewall to allow the port to be used (default 25565) through.  
+    - The command below works using the `ufw` package ('Uncomplicated Firewall') to set the OS firewall to allow programs to send/recieve the 25565 port number.  
 ```
 sudo ufw allow 25565
-```
-The above command works using the `ufw` package ('Uncomplicated Firewall') to set the OS firewall to allow programs to send/recieve the 25565 port number.  
+```  
+2. Set port forwarding rule to allow traffic through network router - ( TCP protocol / port number / host computer or VM local IPv4 )  
+    - Log into your network router and set a port forwarding rule - entering your local ipv4 address, port number(s) to be used, and TCP or UDP & TCP.
