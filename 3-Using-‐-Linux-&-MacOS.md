@@ -1,3 +1,5 @@
+- The script does not require a graphical desktop environment and can be run from CLI environments - it prints text to terminal, not graphics!
+
 # Quick Summary - Linux / MacOS
 
 1. Make a folder and place your folder of `mods` and any others like `config`, `defaultconfigs`, `scripts`  inside.  
@@ -74,15 +76,12 @@ or this: `sudo dnf install xmlstarlet jq nslookup`
 
 ***
 
-## Notes
+## Note - you must still:  
 
-- The script does not require a graphical desktop environment and can be run from CLI environments - it prints text to terminal, not graphics!
-- User must still:  
-
-1. Set OS firewall to allow the port to be used (default 25565) through.  
+1. **Set OS firewall** - to allow the port to be used (default 25565) through.  
     - The command below works using the `ufw` package ('Uncomplicated Firewall') to set the OS firewall to allow programs to send/recieve the 25565 port number.  
 ```
 sudo ufw allow 25565
 ```  
-2. Set port forwarding rule to allow traffic through network router - ( TCP protocol / port number / host computer or VM local IPv4 )  
+2. **Set port forwarding rule** - to allow traffic through network router - ( TCP protocol / port number / host computer or VM local IPv4 )  
     - Log into your network router and set a port forwarding rule - entering your local ipv4 address, port number(s) to be used, and TCP.  If using a voicechat mod - add additional rules for whichever ports are used (usually 24454 UDP)
