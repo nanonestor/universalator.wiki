@@ -20,7 +20,7 @@
 `curl -O https://raw.githubusercontent.com/nanonestor/universalator/latest-linux/Universalator-linux.sh`  
 `sudo apt update`  
 `sudo apt upgrade`  
-`sudo apt install xmlstarlet jq dnsutils`  
+`sudo apt install xmlstarlet jq dnsutils zip unzip`  
 `chmod +rwx Universalator-linux.sh`  
 `bash Universalator-linux.sh`   
 
@@ -33,7 +33,7 @@
 
 `curl -O https://raw.githubusercontent.com/nanonestor/universalator/latest-linux/Universalator-linux.sh`  
 `sudo pacman -Sy`  
-`sudo pacman -S xmlstarlet jq dnsutils`  
+`sudo pacman -S xmlstarlet jq dnsutils zip unzip`  
 `chmod +rwx Universalator-linux.sh`  
 `bash Universalator-linux.sh`   
 
@@ -46,7 +46,7 @@
 
 `curl -O https://raw.githubusercontent.com/nanonestor/universalator/latest-linux/Universalator-linux.sh`  
 `sudo yum update`  
-`sudo yum install xmlstarlet jq dnsutils`  
+`sudo yum install xmlstarlet jq dnsutils zip unzip`  
 or this: `sudo dnf check-update`  
 or this: `sudo dnf install xmlstarlet jq nslookup`  
 `chmod +rwx Universalator-linux.sh`  
@@ -59,7 +59,7 @@ or this: `sudo dnf install xmlstarlet jq nslookup`
 - From Terminal in `server folder`:
 
 `curl -O https://raw.githubusercontent.com/nanonestor/universalator/latest-linux/Universalator-linux.sh`   
-`brew install xmlstarlet jq dnsutils`  
+`brew install xmlstarlet jq dnsutils zip unzip`  
 `chmod +rwx Universalator-linux.sh`  
 `bash Universalator-linux.sh`  
 
