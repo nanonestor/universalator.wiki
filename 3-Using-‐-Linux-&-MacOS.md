@@ -46,9 +46,9 @@
 
 `curl -O https://raw.githubusercontent.com/nanonestor/universalator/latest-linux/Universalator-linux.sh`  
 `sudo yum update`  
-`sudo yum install xmlstarlet jq dnsutils zip unzip`  
+`sudo yum install xmlstarlet jq perl-Digest-SHA zip unzip`  
 or this: `sudo dnf check-update`  
-or this: `sudo dnf install xmlstarlet jq nslookup`  
+or this: `sudo dnf install xmlstarlet jq perl-Digest-SHA zip unzip`  
 `chmod +rwx Universalator-linux.sh`  
 `bash Universalator-linux.sh`  
 
