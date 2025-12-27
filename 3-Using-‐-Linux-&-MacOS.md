@@ -68,7 +68,7 @@ or this: `sudo dnf install xmlstarlet jq perl-Digest-SHA zip unzip`
     - Download the latest version of the Universalator script:  
     `curl -O https://raw.githubusercontent.com/nanonestor/universalator/latest-linux/Universalator-linux.sh`  
     - Install any system utilities which the script requires using the **homebrew** package manager:  
-    `brew install xmlstarlet jq dnsutils zip unzip`  
+    `brew install xmlstarlet jq bind zip unzip`  
     - Add the relevant permisions to the script so that it can be allowed to work:  
     `chmod +rwx Universalator-linux.sh`  
     - Run the script:  
