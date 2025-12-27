@@ -56,12 +56,25 @@ or this: `sudo dnf install xmlstarlet jq perl-Digest-SHA zip unzip`
 
 ### MacOS (OSX) - Example (Direct script download)
 
-- From Terminal in `server folder`:
+1. It is **highly suggested** to install the command line utility **homebrew** to install required packages from macOS terminals.  
+    [https://brew.sh/](https://brew.sh/)
 
-`curl -O https://raw.githubusercontent.com/nanonestor/universalator/latest-linux/Universalator-linux.sh`   
-`brew install xmlstarlet jq dnsutils zip unzip`  
-`chmod +rwx Universalator-linux.sh`  
-`bash Universalator-linux.sh`  
+2. _**NOTE: MacOS (previously known as OSX) Comes by default installed with an absurdly old version of the 'bash' utility to due to newer versions of 'bash' having licensing requirements apple wishes to avoid (publishing all of their source code publicly).**_  
+    - _**Universalator requires you to install 'bash' version 5.0 or newer to function.**_  
+    - If you have the **homebrew** utility (see 1. above), you can install the newest bash version **from terminal:**  
+      `brew install bash`
+
+3. From Terminal in `server folder`:  
+    - Download the latest version of the Universalator script:  
+    `curl -O https://raw.githubusercontent.com/nanonestor/universalator/latest-linux/Universalator-linux.sh`  
+    - Install any system utilities which the script requires using the **homebrew** package manager:  
+    `brew install xmlstarlet jq dnsutils zip unzip`  
+    - Add the relevant permisions to the script so that it can be allowed to work:  
+    `chmod +rwx Universalator-linux.sh`  
+    - Run the script:  
+    `bash Universalator-linux.sh`  
+
+    For any future script use, merely run the script file again with `bash Universalator-linux.sh`  
 
 ***
 
