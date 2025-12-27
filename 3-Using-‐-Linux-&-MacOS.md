@@ -59,7 +59,7 @@ or this: `sudo dnf install xmlstarlet jq perl-Digest-SHA zip unzip`
 1. It is **highly suggested** to install the command line utility **homebrew** to install required packages from macOS terminals.  
     [https://brew.sh/](https://brew.sh/)
 
-2. _**NOTE: MacOS (previously known as OSX) Comes by default installed with an absurdly old version of the 'bash' utility to due to newer versions of 'bash' having licensing requirements apple wishes to avoid (publishing all of their source code publicly).**_  
+2. _**NOTE: MacOS (previously known as OSX) Comes by default installed with an absurdly old version of the 'bash' utility due to newer versions of 'bash' having licensing requirements apple wishes to avoid (publishing all of their source code publicly).**_  
     - _**Universalator requires you to install 'bash' version 5.0 or newer to function.**_  
     - If you have the **homebrew** utility (see 1. above), you can install the newest bash version **from terminal:**  
       `brew install bash`
