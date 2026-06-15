@@ -43,11 +43,15 @@ Support can be found at the Discord home for the project:
 > [!TIP] 
 > If you are new to manually handling files, read the Basics Wiki linked above 
 
+*** 
+
+## Overview (See example photo below)
+
 - Extract the BAT file from the downloaded ZIP file.  
 - Copy the BAT file to the location of your server folder - **see example photo below**.  
 - Run the BAT file now occupying the server folder - **see example photo below**.
-- Enter your settings. 
-- Once at main menu enter `L for Launch`, or enter any other `listed command`
+    - Enter your settings. 
+    - Once at main menu enter `L for Launch`, or enter any other `listed command`
 
 > [!WARNING]  
 > DO NOT have your server folder on Windows desktop or inside a Windows system folder  
