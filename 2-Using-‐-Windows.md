@@ -1,5 +1,5 @@
 
-# Basics Wiki - Windows 10/11
+# Basics Walkthrough - Windows 10/11
 
 ## 1. Create or use a folder using File Explorer  
 - Open File Explorer - you can Windows search for it if needed
