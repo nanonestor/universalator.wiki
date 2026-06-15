@@ -21,6 +21,8 @@
 > DO NOT Just use a folder located on Windows Desktop / Downloads / Documents.  
 > The script won't let you use these as locations.  They can be set as cloud storage and have file access permission issues.
 
+*** 
+
 You should now have a folder such as `C:\Myserver`
 
 ***
