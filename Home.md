@@ -38,7 +38,7 @@ Support can be found at the Discord home for the project:
 
 ## Using ( Windows )
 
-   - ## [Windows Basics Wiki (Link)](https://github.com/nanonestor/universalator/wiki/2-Using-%E2%80%90-Windows)
+   - ## [Windows Basics Walkthrough](https://github.com/nanonestor/universalator/wiki/2-Using-%E2%80%90-Windows)
 
 > [!TIP] 
 > If you are new to manually handling files, read the Basics Wiki linked above 
