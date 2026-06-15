@@ -9,7 +9,15 @@
 3. Open a terminal window with prompt in the same folder  
 4. Run the script, first installing any required depedency packages (See Distro specific instructions below).
 
+***
+
+***
+
+***
+
 ## OS Specific instructions below for installation:  
+
+***
 
 ***
 
