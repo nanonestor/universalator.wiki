@@ -54,8 +54,8 @@ Support can be found at the Discord home for the project:
     - Once at main menu enter `L for Launch`, or enter any other `listed command`
 
 > [!WARNING]  
-> DO NOT have your server folder on Windows desktop or inside a Windows system folder  
-> The script WILL NOT let you use itself there becuase of possible file accesss permission issues, and potential cloud storage status.
+> DO NOT have your server folder on Windows desktop or inside a Windows system folder (Downloads / Documents).  
+> The script WILL NOT let you use itself there because of possible file accesss permission issues, and/or potential use as cloud storage.  
  
 <p align="left">
   <img src="https://github.com/nanonestor/universalator/raw/images/fancyserver1.JPG" />
