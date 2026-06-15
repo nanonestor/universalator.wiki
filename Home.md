@@ -38,12 +38,21 @@ Support can be found at the Discord home for the project:
 
 ## Using ( Windows )
 
-- Extract the BAT file from the downloaded ZIP file.  Copy the BAT file to the location of your server folder - **see example photo below**.  
-    (Do not have your server folder on Windows desktop or inside a Windows system folder - **see example photo below**. )
-- **IF** - you are going to use a UDP port for voice chat see the **NETWORKING** section below.
+   - ## [Windows basics wiki](https://github.com/nanonestor/universalator/wiki/2-Using-%E2%80%90-Windows)
+
+> [!TIP] 
+> If you are new to manually handling files, read the Basics Wiki linked above 
+
+- Extract the BAT file from the downloaded ZIP file.  
+- Copy the BAT file to the location of your server folder - **see example photo below**.  
 - Run the BAT file now occupying the server folder - **see example photo below**.
-- Enter your settings. Once at main menu read main menu entry options.  
-- [(More Windows instructions)](https://github.com/nanonestor/universalator/wiki/2-Using-%E2%80%90-Windows)  
+- Enter your settings. 
+- Once at main menu enter `L for Launch`, or enter any other `listed command`
+
+> [!WARNING]  
+> DO NOT have your server folder on Windows desktop or inside a Windows system folder  
+> The script WILL NOT let you use itself there becuase of possible file accesss permission issues, and potential cloud storage status.
+ 
 <p align="left">
   <img src="https://github.com/nanonestor/universalator/raw/images/fancyserver1.JPG" />
 </p>
