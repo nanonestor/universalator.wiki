@@ -1,124 +1,242 @@
 
-# Quick Summary - Running Server Files
+# Basics Wiki - Windows 10/11
 
-* 1- Create a server folder 
+## 1. Create or use a folder using File Explorer  
+- Open File Explorer - you can Windows search for it if needed
+<p align="left"><img src="https://github.com/nanonestor/universalator/raw/images/wiki-windows/file-explorer.png" width="300"></p>
 
-***
+---
 
-* 2- Files required 
-    - Place a copy of the `Universalator.bat` script file and server folders/files in this folder. 
-    - Copy to this folder: 
-        - Any folders you would like to use with the server from the modded Minecraft profile the server will be used with. 
+- Find `This PC` in the left-hand column
+- Within `This PC` select an internal hard drive such as `C:\`
+- Create a new folder and rename it by either:
+    - <u>Clicking</u> `New +` at the top/left of the Window
+    - <u>Right-Clicking</u> in blank space on the right hand column and selecting `new > folder` in the context menu
 
-            **or** 
 
-        - Copy in the files from a modpack server pack ZIP file if available. 
 
-**Required files (minimum)** - a 'mods' folder (with mod files inside) and a copy of the _Universalator_ BAT script file.
+<p align="left"><img src="https://github.com/nanonestor/universalator/raw/images/wiki-windows/new-folder.png" width="400"></p>
 
-<p align="center">
-  <img src="https://github.com/nanonestor/universalator/raw/images/basicserver1.JPG">
-</p>
+> [!CAUTION]  
+> DO NOT Just use a folder located on Windows Desktop / Downloads / Documents.  
+> The script won't let you use these as locations.  They can be set as cloud storage and have file access permission issues.
 
-**Required files (plus extra files for more customization)**
-
-<p align="center">
-  <img src="https://github.com/nanonestor/universalator/raw/images/fancyserver1.JPG" />
-</p>
-
+You should now have a folder such as `C:\Myserver`
 
 ***
 
-* 3- Run the **Universalator.bat** file.  
+## 2. Get a Universalator script copy
+- Download a ZIP of the newest version of the Universalator script from this github
+- Go to the `Downloads` folder in File Explorer
+- `Right-Click` on the ZIP file and choose `Extract All...` (or use your own zip management program of choice)
 
-    - Follow the questions / prompts the script asks for setup. 
+<p align="left"><img src="https://github.com/nanonestor/universalator/raw/images/wiki-windows/extract-zip.png" width="500"></p>
 
-    - Once settings are finished you will be at the **main menu**. 
+---
 
-        - You may enter **L** to launch, **or** choose another menu entry option. 
+- Find the script file inside the unzipped folder and `Right-Click` the file, then click `Copy`
 
-        - **Note** that for others to connect to the server, you must have a method of port forwarding set up.
+<p align="left"><img src="https://github.com/nanonestor/universalator/raw/images/wiki-windows/copy-bat-file.png" width="500"></p>
 
-![Welcome screen](https://github.com/nanonestor/universalator/raw/images/menunew.JPG)
+---
 
-**If error messages shown see the <ins>[Troubleshooting Section](https://github.com/nanonestor/universalator/wiki/4-Troubleshooting)</ins> of this wiki.**  
-**If error messages shown see the <ins>[Troubleshooting Section](https://github.com/nanonestor/universalator/wiki/4-Troubleshooting)</ins> of this wiki.**    
+- Navigate to the empty folder made for the server
+- `Right-Click` on the right hand column blank space and click `Paste`
+
+<p align="left"><img src="https://github.com/nanonestor/universalator/raw/images/wiki-windows/paste-bat-file.png" width="500"></p>
+
+---
+
+- Your folder should look like this
+
+<p align="left"><img src="https://github.com/nanonestor/universalator/raw/images/wiki-windows/folder-basic.png" width="500"></p>
+
+> [!NOTE]
+> **If you will be importing a Curseforge app profile continue to [step 3.](https://github.com/nanonestor/universalator/wiki/2-Using-%E2%80%90-Windows/_edit#3-basic-settings)**
+
+> [!NOTE]
+> **If you will be importing a Curseforge app profile continue to [step 3.](https://github.com/nanonestor/universalator/wiki/2-Using-%E2%80%90-Windows/_edit#3-basic-settings)**
+
+---
+
+- If you have a folder of mods you wish to use copy it into this folder (see below)
+
+<p align="left"><img src="https://github.com/nanonestor/universalator/raw/images/wiki-windows/folder-mods.png" width="500"></p>
+
+---
+
+- If you have both a folder of mods and additional customizations - copy **all of the contents** into this folder (see below)  
+    **(Such as a server pack you downloaded)**  
+
+<p align="left"><img src="https://github.com/nanonestor/universalator/raw/images/wiki-windows/folder-fancy.png" width="500"></p>
 
 ***
 
-* 4- Once required installation and setup has been completed, the script will launch the server files!  
-You should see a lot of messages which eventually stop shortly after seeing messages about 'Preparing spawn area: %'.
+## 3. Basic Settings
 
-`Note - often a few other processes happen after 'Preparing spawn area: %' reaches 100% / completes which may put the messages out of view in the console.  If you think the server may have either finished loading or frozen and aren't sure - scroll up in the console messages and see if you simply missed seeing the spawn area % messages.`
+- `Double-Click` or `Right-Click`>`Open` to begin running the script copy from this folder
+- If Windows prompts a warning, click `Run / Run Anyway / Etc.`
 
-![Done](https://github.com/nanonestor/universalator/raw/images/worlddone.JPG)
+> [!TIP]
+> Some Windows versions make you click text labeled `more info` before showing you `Run / Run Anyway` buttons.
 
-After the server files finish loading - Players may join the server through the modded Minecraft client multiplayer screen - add the IP address being used as a server - and connect.  
+---
 
-The IP address to be used does depend on the location of the client wanting to connect:  
+<p align="left"><img src="https://github.com/nanonestor/universalator/raw/images/wiki-windows/warning-message.png" width="500"></p>
 
-* Clients **outside** the current router network use the **PUBLIC IPv4 ADDRESS** (and port being used).  
-`Example Public IP:port - 272.45.56.93:25565`
-* Clients **inside** the current router network use the **INTERNAL IPv4 ADDRESS** (and port being used).  
-`Example Internal IP:port - 10.0.0.145:25565`
-* Clients on the **same computer** use the word '**localhost**' (or the above internal IP address and port)  
-`localhost`
+---
+
+- If you have the Curseforge App installed you will be asked if you would like to import a profile directly from the app storage locaton
+
+<p align="left"><img src="https://github.com/nanonestor/universalator/raw/images/wiki-windows/import-or-manual.png" width="500"></p>
+
+---
+
+ - If you enter `I` for `import` next enter a number choice
+
+<p align="left"><img src="https://github.com/nanonestor/universalator/raw/images/wiki-windows/import-select.png" width="500"></p>
+
+--- 
+
+- If the information looks correct enter Y
+
+> [!NOTE]
+> Modloader version can be changed later at the main menu.
+
+<p align="left"><img src="https://github.com/nanonestor/universalator/raw/images/wiki-windows/import-accept.png" width="500"></p>
+
+--- 
+
+- If you are given Java version choices enter a choice.
+
+> [!NOTE]
+> Java version can be changed later at the main menu.
+
+<p align="left"><img src="https://github.com/nanonestor/universalator/raw/images/wiki-windows/java-select.png" width="500"></p>
+
+---
+
+- Enter a value for how much RAM (Memory) to use maximum
+
+> [!NOTE]
+> Look at the top of the window at how much your computer has total and how much free / available
+
+> [!WARNING]  
+> ALWAYS Enter less maximum Ram for the server than free / available  
+> Your operating system (Windows) and other programs need Ram to operate also!  
+
+<p align="left"><img src="https://github.com/nanonestor/universalator/raw/images/wiki-windows/ram-enter.png" width="500"></p>
+
+---
+
+- If you want to scan the mod files for ones which only belong on client side (the game program / regular Minecraft program not the server) enter `Y` when prompted
+
+<p align="left"><img src="https://github.com/nanonestor/universalator/raw/images/wiki-windows/client-scan.png" width="500"></p>
+
+- If the scan finds mods that only belong client side and not on servers, confirm you want them removed with `Y`
+
+<p align="left"><img src="https://github.com/nanonestor/universalator/raw/images/wiki-windows/client-remove.png" width="500"></p>
+
 ***
+
+## 4. Launching
+
+- At the main menu enter `L` for Launch
+
+> [!TIP]
+> If you want to see all possible main menu commands, enter `A` instead.
+
+<p align="left"><img src="https://github.com/nanonestor/universalator/raw/images/wiki-windows/main-menu.png" width="500"></p>
+
+---
+
+- Files will download and install if needed for the Java version to be used and for the core Minecraft / Modloader server files.
+
+<p align="left"><img src="https://github.com/nanonestor/universalator/raw/images/wiki-windows/installing.png" width="500"></p>
+
+---
+
+- If prompted, accept the Minecraft EULA agreement
+
+<p align="left"><img src="https://github.com/nanonestor/universalator/raw/images/wiki-windows/eula.png" width="500"></p>
+
+---
+
+- At the **Ready to Launch** screen enter anything except M to begin the server program launch
+
+> [!TIP]
+> Note the public IP address displayed for reference - this public IP is for your computer, not for the server program.
+
+<p align="left"><img src="https://github.com/nanonestor/universalator/raw/images/wiki-windows/launch-ready2.png" width="500"></p>
+
+--- 
+
+- If the server finishes loading successfully it will show a `Done` message.  
+
+> [!NOTE]  
+> The `Done` message is almost never the very last line displayed.  
+> Sometimes it's buried in almost a screen's worth of post-done tasks!  
+
+<p align="left"><img src="https://github.com/nanonestor/universalator/raw/images/wiki-windows/server-ready.png" width="500"></p>
+
+---
+
+## 5.  Joining the server
+
+- Open a client game using the exact same mods (and file versions) as the server.
+
+> [!NOTE]
+> You can have additional **client-side** mods loaded with the game, as long as the server doesn't require them.
+
+<p align="left"><img src="https://github.com/nanonestor/universalator/raw/images/wiki-windows/client-play.png" width="500"></p>
+
+---
+
+- At the main menu go to the `Multiplayer` screen
+
+<p align="left"><img src="https://github.com/nanonestor/universalator/raw/images/wiki-windows/client-mainmenu.png" width="500"></p>
+
+---
+
+- Click `Add Server`
+
+<p align="left"><img src="https://github.com/nanonestor/universalator/raw/images/wiki-windows/client-add-server.png" width="500"></p>
+
+---
+
+**For joining a server running on the same computer**
+
+- Enter the literal word `localhost` in the address bar.  
+    (You can also enter `127.0.0.1` which `localhost` is an alias of)  
+
+<p align="left"><img src="https://github.com/nanonestor/universalator/raw/images/wiki-windows/client-localhost.png" width="500"></p>
+
+> [!IMPORTANT]
+> If you changed settings to use a non-default port number, you will need to enter `127.0.0.1:` with the port number following.  
+> For example `127.0.0.1:25585`  (See photo below)
+
+<p align="left"><img src="https://github.com/nanonestor/universalator/raw/images/wiki-windows/client-homeip.png" width="500"></p>
+
+--- 
+
+- If the server is seen by the game client you will see green signal bar rather than a red X.  
+    Click the server entry and then click `Join Server`  
+
+<p align="left"><img src="https://github.com/nanonestor/universalator/raw/images/wiki-windows/client-join.png" width="500"></p>
+
+<p align="left"><img src="https://github.com/nanonestor/universalator/raw/images/wiki-windows/client-success.png" width="500"></p>
+
+***
+
 If the above was successful you should now be able to play and use your server!  
 
-To close it - it is best to enter into the console window ` /stop `  
-This will be sure to save world data correctly.  
+> [!TIP]  
+> Helpful commands  
+> - `/stop` safely saves world files and stops the server  
+> - `/op <username>` grants admin permissions to a user  
+> - `/deop <userename` revokes admint permissions to a user  
+>    
+> [More Useful Commands - Minecraft Wiki](https://minecraft.wiki/w/Commands)  
 
-Closing the server window with the window x or ending it with Windows task manager may result in lost data.  
+*** 
 
-***
-
-# Detailed Instructions
-
-## File browser
-
-* It is absolutely essential that you understand the basics of using a file browser.  Windows comes with a file browser named 'File Explorer'.  
-
-> [Wiki - Georgetown University - working with File Explorer](https://uis.georgetown.edu/file-explorer/)  
-> [Wiki - GCFGlobal Windows basics](https://edu.gcfglobal.org/en/windowsbasics/working-with-files/1/)  
-> [Wiki - Windows Central - Getting the most out of File Explorer](https://www.windowscentral.com/how-get-most-out-file-explorer-windows-10)  
-
-
-
-* It is HIGHLY recommended to show file extensions in your file browser.  For example - instead of only seeing a file named `myfile` or `universalator` see the file with it's actual extension - `myfile.txt` or `universalator.bat`.
-
-> [How to enable viewing file extensions - (Adobe help)](https://helpx.adobe.com/x-productkb/global/show-hidden-files-folders-extensions.html)  
-> [How to enable viewing file extensions - (Windows Central)](https://www.windowscentral.com/how-get-most-out-file-explorer-windows-10#show_extensions_fileexplorer_windows10:~:text=and%20network%20shares.-,How%20to%20show%20file%20extensions%20in%20File%20Explorer,-To%20show%20extensions)  
-
-## Starting from scratch - making your own server folder
-
-***
-
-1. Create a new folder which will be the main folder all of the server files will be placed in.  
-Use File Explorer to make this folder.  
-
-    * For example - `C:\myserver` or `C:\myservers\mycoolserver`  
-    * **DO NOT** create/place this folder on your **desktop**, or in sub-folders of the windows '**documents**' or '**onedrive**' folders.  This is because those folder locations all can have issues with system permissions and also with being used as cloud storage.
-
-***
-
-2. Copy into this new server folder:
-
-
-* (REQUIRED) A copy of the `universalator.bat` script file.
-
-* (REQUIRED) A folder named (exactly) '`mods`' containing all of the mods you would like the server to run.  You can copy the 'mods' folder of existing modpacks who otherwise have not published server packs - the Universalator script can scan them later to weed out client-only mods!
-
-* (OPTIONAL) Any other folders or files that you want to add as customizations.  
-
-    * You can copy existing modpack folders named '`config`' if you know it contains non-default settings you want to be applied.  However if '`config`' is not included, or only some files included - the mod files will generate their own default configs files if they detect their corresponding config file is not present yet.
-
-    * Some other possibly wanted folders from existing/client modpacks- `defaultconfigs` `scripts` `kubejs`  
-
-***
-
-3. Run the `universalator.bat` script file - by double clicking with mouse or right click file > open  
-You should then see its' window open with a main welcome screen.  
-Read the prompt messages and fill in the information it asks.
-
-***
